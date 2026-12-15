@@ -1,134 +1,14 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-11T18:53:12+08:00",
+  "prepared_at": "2026-12-15T23:44:24+08:00",
   "collection_run": {
-    "id": 48759323412,
-    "head_sha": "d623e1f4156e3da7bad74b709fdb5ec021928e5f",
+    "id": 49569007240,
+    "head_sha": "4390a4b84f61b9d7131677d79ccf50fbf17af593",
     "conclusion": "failure",
-    "url": "https://github.com/Jialiangni/taigi_activities/actions/runs/48759323412",
-    "artifact_id": 16513779147
+    "url": "https://github.com/Jialiangni/taigi_activities/actions/runs/49569007240",
+    "artifact_id": 16898579301
   },
   "items": [
-    {
-      "activity_id": "gameislearning_16997974i94_20261213_1430",
-      "source_hash": "64de26270fc2bc1b365830bf0bbcd8b876061ebb8341816503583f5f53f86da1",
-      "activity": {
-        "id": "gameislearning_16997974i94_20261213_1430",
-        "title": "連拜拜mā beh管：戰後政府ê改善民俗政策",
-        "description": "講師：張靖委（民俗亂彈編輯、北藝大建築與文化資產研究所碩士）\n主題：連拜拜mā beh管：戰後政府ê改善民俗政策\n費用：免費參加，請先報名。\n#配合文化部培育台語家庭計畫集點\n台語使用比例 80%\n洽詢電話：02-2311-2199\n聯絡信箱：bongpo1996@gmail.com\n主辦單位：不當黨產處理委員會\n承辦單位：李江却台語文教基金會",
-        "city": "新北市",
-        "district": "淡水區",
-        "category": "台語活動",
-        "start_time": "2026-12-13T14:30:00+08:00",
-        "end_time": "2026-12-13T16:30:00+08:00",
-        "venue": "無論如河書店（新北市淡水區中正路5巷26號2樓）",
-        "address": "新北市淡水區中正路5巷26號2樓 無論如河書店",
-        "organizer": "不當黨產處理委員會",
-        "source_platform": "台語站",
-        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=16997974i94",
-        "registration_url": "https://forms.gle/atjbxcmuvBmfgw3K8",
-        "price_info": "免費，報名方式請看活動公告",
-        "is_free": true
-      },
-      "row": {
-        "activity": {
-          "id": "gameislearning_16997974i94_20261213_1430",
-          "title": "連拜拜mā beh管：戰後政府ê改善民俗政策",
-          "description": "講師：張靖委（民俗亂彈編輯、北藝大建築與文化資產研究所碩士）\n主題：連拜拜mā beh管：戰後政府ê改善民俗政策\n費用：免費參加，請先報名。\n#配合文化部培育台語家庭計畫集點\n台語使用比例 80%\n洽詢電話：02-2311-2199\n聯絡信箱：bongpo1996@gmail.com\n主辦單位：不當黨產處理委員會\n承辦單位：李江却台語文教基金會",
-          "city": "新北市",
-          "district": "淡水區",
-          "category": "台語活動",
-          "start_time": "2026-12-13T14:30:00+08:00",
-          "end_time": "2026-12-13T16:30:00+08:00",
-          "venue": "無論如河書店（新北市淡水區中正路5巷26號2樓）",
-          "address": "新北市淡水區中正路5巷26號2樓 無論如河書店",
-          "organizer": "不當黨產處理委員會",
-          "source_platform": "台語站",
-          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=16997974i94",
-          "registration_url": "https://forms.gle/atjbxcmuvBmfgw3K8",
-          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261105tdzkim.jpg?2",
-          "price_info": "免費，報名方式請看活動公告",
-          "is_free": true,
-          "tags": [
-            "台語",
-            "台語站信任來源",
-            "自動核實場次"
-          ],
-          "raw_metadata": {}
-        },
-        "verification": {
-          "status": "verified",
-          "source_id": "auto_gameislearning_16997974i94",
-          "mode": "official_rules_v1",
-          "method": "台語站為使用者指定信任的台語活動來源；重新核對單場日期、時間、地點、費用標示與報名網址。",
-          "language_evidence": "台語站活動專頁全部列為台語活動（使用者指定信任來源）",
-          "gameislearning_session_key": "2026-12-13T14:30:00+08:00",
-          "confirmed_fields": {
-            "title": "連拜拜mā beh管：戰後政府ê改善民俗政策",
-            "start_time": "2026-12-13T14:30:00+08:00",
-            "end_time": "2026-12-13T16:30:00+08:00",
-            "venue": "無論如河書店（新北市淡水區中正路5巷26號2樓）",
-            "city": "新北市",
-            "organizer": "不當黨產處理委員會",
-            "price_info": "免費，報名方式請看活動公告",
-            "is_free": true
-          },
-          "introduction_evidence": {
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=16997974i94",
-            "checked_at": "2026-12-11T18:53:29+08:00",
-            "snapshot_sha256": "cae93d393a74c2014f129b9356cbec34b42c51d3b76dfc03c9149b113b3c7edc",
-            "method": "announcement_content",
-            "description_taigi": ""
-          },
-          "poster_evidence": {
-            "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261105tdzkim.jpg?2",
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=16997974i94",
-            "checked_at": "2026-12-11T18:53:29+08:00",
-            "snapshot_sha256": "cae93d393a74c2014f129b9356cbec34b42c51d3b76dfc03c9149b113b3c7edc"
-          }
-        }
-      },
-      "source": {
-        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=16997974i94",
-        "title": "連拜拜mā beh管：戰後政府ê改善民俗政策",
-        "required_text": [
-          "連拜拜mā beh管：戰後政府ê改善民俗政策",
-          "無論如河書店（新北市淡水區中正路5巷26號2樓）",
-          "講師：張靖委（民俗亂彈編輯、北藝大建築與文化資產研究所碩士）",
-          "主題：連拜拜mā beh管：戰後政府ê改善民俗政策",
-          "費用：免費參加，請先報名。",
-          "#配合文化部培育台語家庭計畫集點",
-          "台語使用比例 80%",
-          "洽詢電話：02-2311-2199",
-          "聯絡信箱：bongpo1996@gmail.com",
-          "主辦單位：不當黨產處理委員會",
-          "承辦單位：李江却台語文教基金會"
-        ],
-        "checked_at": "2026-12-11T18:53:29+08:00",
-        "snapshot_sha256": "cae93d393a74c2014f129b9356cbec34b42c51d3b76dfc03c9149b113b3c7edc",
-        "automated_review": {
-          "mode": "official_rules_v1",
-          "source_type": "gameislearning",
-          "trusted_language_source": true,
-          "language_claims": [
-            {
-              "origin": "trusted_directory_policy",
-              "quote": "台語站活動專頁全部列為台語活動（使用者指定信任來源）"
-            }
-          ],
-          "registration_url": "https://forms.gle/atjbxcmuvBmfgw3K8",
-          "sessions": [
-            {
-              "start_time": "2026-12-13T14:30:00+08:00",
-              "end_time": "2026-12-13T16:30:00+08:00",
-              "venue": "無論如河書店（新北市淡水區中正路5巷26號2樓）",
-              "address": "新北市淡水區中正路5巷26號2樓 無論如河書店",
-              "city": "新北市"
-            }
-          ]
-        }
-      }
-    },
     {
       "activity_id": "gameislearning_1703c4wri94_20270122_0930",
       "source_hash": "4ce7d77a4de925990d6339f35dfd5059af1e4b222aba109376d9957ec0b615a7",
@@ -195,7 +75,7 @@
           },
           "introduction_evidence": {
             "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1703c4wri94",
-            "checked_at": "2026-12-11T18:53:25+08:00",
+            "checked_at": "2026-12-15T23:44:38+08:00",
             "snapshot_sha256": "c71c2b6b591a66b51412c7b3897a048cf54baa28c0574a4502a56ae80ff92626",
             "method": "announcement_content",
             "description_taigi": ""
@@ -214,7 +94,7 @@
           "詳細內容kiau報名請看連結：",
           "ps. 若是欲報名會當加入科教館的塞恩斯會"
         ],
-        "checked_at": "2026-12-11T18:53:25+08:00",
+        "checked_at": "2026-12-15T23:44:38+08:00",
         "snapshot_sha256": "c71c2b6b591a66b51412c7b3897a048cf54baa28c0574a4502a56ae80ff92626",
         "automated_review": {
           "mode": "official_rules_v1",
@@ -233,124 +113,6 @@
               "end_time": "2027-01-22T16:30:00+08:00",
               "venue": "國立臺灣科學教育館",
               "address": "台北市士林區士商路189號 國立臺灣科學教育館",
-              "city": "臺北市"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "activity_id": "gameislearning_171078s5i94_20261211_1900",
-      "source_hash": "b0580868046be85869026810b57b1cf170c0369c3859cdd5ae2b874a636fa2c7",
-      "activity": {
-        "id": "gameislearning_171078s5i94_20261211_1900",
-        "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-        "description": "人數：67位，額滿為止\n講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）\n一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。\n#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
-        "city": "臺北市",
-        "district": "中山區",
-        "category": "台語活動",
-        "start_time": "2026-12-11T19:00:00+08:00",
-        "end_time": "2026-12-11T21:00:00+08:00",
-        "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-        "address": "台北市中山區中山南路3號 濟南教會",
-        "organizer": "李江却台語文教基金會",
-        "source_platform": "台語站",
-        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171078s5i94",
-        "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
-        "price_info": "免費，報名方式請看活動公告",
-        "is_free": true
-      },
-      "row": {
-        "activity": {
-          "id": "gameislearning_171078s5i94_20261211_1900",
-          "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-          "description": "人數：67位，額滿為止\n講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）\n一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。\n#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
-          "city": "臺北市",
-          "district": "中山區",
-          "category": "台語活動",
-          "start_time": "2026-12-11T19:00:00+08:00",
-          "end_time": "2026-12-11T21:00:00+08:00",
-          "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-          "address": "台北市中山區中山南路3號 濟南教會",
-          "organizer": "李江却台語文教基金會",
-          "source_platform": "台語站",
-          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171078s5i94",
-          "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
-          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261117vftd0q.jpg?2",
-          "price_info": "免費，報名方式請看活動公告",
-          "is_free": true,
-          "tags": [
-            "台語",
-            "台語站信任來源",
-            "自動核實場次"
-          ],
-          "raw_metadata": {}
-        },
-        "verification": {
-          "status": "verified",
-          "source_id": "auto_gameislearning_171078s5i94",
-          "mode": "official_rules_v1",
-          "method": "台語站為使用者指定信任的台語活動來源；重新核對單場日期、時間、地點、費用標示與報名網址。",
-          "language_evidence": "台語站活動專頁全部列為台語活動（使用者指定信任來源）",
-          "gameislearning_session_key": "2026-12-11T19:00:00+08:00",
-          "confirmed_fields": {
-            "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-            "start_time": "2026-12-11T19:00:00+08:00",
-            "end_time": "2026-12-11T21:00:00+08:00",
-            "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-            "city": "臺北市",
-            "organizer": "李江却台語文教基金會",
-            "price_info": "免費，報名方式請看活動公告",
-            "is_free": true
-          },
-          "introduction_evidence": {
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171078s5i94",
-            "checked_at": "2026-11-24T13:45:47+08:00",
-            "snapshot_sha256": "5354e16676e83df5f765a8f5b5f7809f389160f3910dbd96c92aff70708aeae3",
-            "method": "announcement_content",
-            "description_taigi": ""
-          },
-          "poster_evidence": {
-            "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261117vftd0q.jpg?2",
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171078s5i94",
-            "checked_at": "2026-11-24T13:45:47+08:00",
-            "snapshot_sha256": "5354e16676e83df5f765a8f5b5f7809f389160f3910dbd96c92aff70708aeae3"
-          }
-        }
-      },
-      "source": {
-        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=171078s5i94",
-        "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-        "required_text": [
-          "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-          "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-          "人數：67位，額滿為止",
-          "講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）",
-          "一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。",
-          "#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持",
-          "台語使用比例100%",
-          "主辦單位：李江却台語文教基金會",
-          "協辦單位：台灣基督長老教會濟南教會"
-        ],
-        "checked_at": "2026-11-24T13:45:47+08:00",
-        "snapshot_sha256": "5354e16676e83df5f765a8f5b5f7809f389160f3910dbd96c92aff70708aeae3",
-        "automated_review": {
-          "mode": "official_rules_v1",
-          "source_type": "gameislearning",
-          "trusted_language_source": true,
-          "language_claims": [
-            {
-              "origin": "trusted_directory_policy",
-              "quote": "台語站活動專頁全部列為台語活動（使用者指定信任來源）"
-            }
-          ],
-          "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
-          "sessions": [
-            {
-              "start_time": "2026-12-11T19:00:00+08:00",
-              "end_time": "2026-12-11T21:00:00+08:00",
-              "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-              "address": "台北市中山區中山南路3號 濟南教會",
               "city": "臺北市"
             }
           ]
@@ -423,7 +185,7 @@
           },
           "introduction_evidence": {
             "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=17111eh1i94",
-            "checked_at": "2026-12-11T18:53:20+08:00",
+            "checked_at": "2026-12-15T23:44:33+08:00",
             "snapshot_sha256": "d0467cdd716849693de07a249c527cb2b029c90ac31e62b4caf35a67a7876c16",
             "method": "announcement_content",
             "description_taigi": ""
@@ -431,7 +193,7 @@
           "poster_evidence": {
             "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261117kmktp7.jpg?2",
             "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=17111eh1i94",
-            "checked_at": "2026-12-11T18:53:20+08:00",
+            "checked_at": "2026-12-15T23:44:33+08:00",
             "snapshot_sha256": "d0467cdd716849693de07a249c527cb2b029c90ac31e62b4caf35a67a7876c16"
           }
         }
@@ -468,7 +230,7 @@
           "#台北 #親子共學 #全台語活動",
           "#聖誕 #冬令營 #營隊 #兒童"
         ],
-        "checked_at": "2026-12-11T18:53:20+08:00",
+        "checked_at": "2026-12-15T23:44:33+08:00",
         "snapshot_sha256": "d0467cdd716849693de07a249c527cb2b029c90ac31e62b4caf35a67a7876c16",
         "automated_review": {
           "mode": "official_rules_v1",
@@ -487,131 +249,6 @@
               "end_time": "2026-12-26T12:00:00+08:00",
               "venue": "樂暢親子共學空間",
               "address": "台北市大同區長安西路78巷4弄5號2樓 樂暢親子共學空間",
-              "city": "臺北市"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "activity_id": "gameislearning_171533kmi94_20261213_1300",
-      "source_hash": "30f22d7ee7d9f4184e9e0ec12b94fd978d3abc6a50360d737666a4148f62b9a0",
-      "activity": {
-        "id": "gameislearning_171533kmi94_20261213_1300",
-        "title": "台語台咱的歌 x 囡仔頭家💥招募倒數一週！💥",
-        "description": "想來當一日囡仔頭家的小朋友，快到留言區點選報名表單😎\n𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃\n公視台語台將於12月將舉辦「咱的歌 親子音樂派對」，活動內容包含音樂舞台演出、趣味闖關體驗，以及充滿童趣的囡仔頭家台語市集！「囡仔頭家台語市集」以孩子為主角，透過角色扮演與實踐，在真實生活情境中自然使用母語，並從中學習到惜物與分享。\n◌時間｜2026年12月13日（日）13:00～17:00（12:00～12:30開放報到）\n◌地點｜中山堂生活廣場（臺北市中正區光復里延平南路83號）\n◌招募對象｜3歲以上，12歲以下，會說台語或願意說的小朋友\n◌攤位數量｜9組（免費參加，不收取攤位費 ）\n☑️以個人或家庭自用的二手物品為主，例如二手書籍、玩具、文具等。\n✖️不開放販售批發商品、高價物品、食品、藥品及非親子類用品。\n☑️以分享、交流及趣味體驗為主，例如說故事、桌上遊戲、手作體驗等。\n✖️活動內容不得使用電力、加熱設備或電子產品，也不得具危險或不適合兒童參與的項目。\n◌市集進行方式｜以分享與交流為主要目的，鼓勵囡仔頭家們採取「以物易物」的方式互相交換，或採「小額現金交易」（每件商品單價須低於50元）。\n◌報名期間｜即日起至11月25日（三）下午2:00截止\n◌錄取通知｜2026年11月30日（一）公告於「咱的歌」、「台語兒少」臉書粉絲專頁",
-        "city": "臺北市",
-        "district": "中正區",
-        "category": "台語故事",
-        "start_time": "2026-12-13T13:00:00+08:00",
-        "end_time": "2026-12-13T17:00:00+08:00",
-        "venue": "中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-        "address": "台北市中正區延平南路83號 中山堂生活廣場",
-        "organizer": "主辦單位請見活動公告",
-        "source_platform": "台語站",
-        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171533kmi94",
-        "registration_url": "",
-        "price_info": "免費，報名方式請看活動公告",
-        "is_free": true
-      },
-      "row": {
-        "activity": {
-          "id": "gameislearning_171533kmi94_20261213_1300",
-          "title": "台語台咱的歌 x 囡仔頭家💥招募倒數一週！💥",
-          "description": "想來當一日囡仔頭家的小朋友，快到留言區點選報名表單😎\n𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃\n公視台語台將於12月將舉辦「咱的歌 親子音樂派對」，活動內容包含音樂舞台演出、趣味闖關體驗，以及充滿童趣的囡仔頭家台語市集！「囡仔頭家台語市集」以孩子為主角，透過角色扮演與實踐，在真實生活情境中自然使用母語，並從中學習到惜物與分享。\n◌時間｜2026年12月13日（日）13:00～17:00（12:00～12:30開放報到）\n◌地點｜中山堂生活廣場（臺北市中正區光復里延平南路83號）\n◌招募對象｜3歲以上，12歲以下，會說台語或願意說的小朋友\n◌攤位數量｜9組（免費參加，不收取攤位費 ）\n☑️以個人或家庭自用的二手物品為主，例如二手書籍、玩具、文具等。\n✖️不開放販售批發商品、高價物品、食品、藥品及非親子類用品。\n☑️以分享、交流及趣味體驗為主，例如說故事、桌上遊戲、手作體驗等。\n✖️活動內容不得使用電力、加熱設備或電子產品，也不得具危險或不適合兒童參與的項目。\n◌市集進行方式｜以分享與交流為主要目的，鼓勵囡仔頭家們採取「以物易物」的方式互相交換，或採「小額現金交易」（每件商品單價須低於50元）。\n◌報名期間｜即日起至11月25日（三）下午2:00截止\n◌錄取通知｜2026年11月30日（一）公告於「咱的歌」、「台語兒少」臉書粉絲專頁",
-          "city": "臺北市",
-          "district": "中正區",
-          "category": "台語故事",
-          "start_time": "2026-12-13T13:00:00+08:00",
-          "end_time": "2026-12-13T17:00:00+08:00",
-          "venue": "中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-          "address": "台北市中正區延平南路83號 中山堂生活廣場",
-          "organizer": "主辦單位請見活動公告",
-          "source_platform": "台語站",
-          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171533kmi94",
-          "registration_url": "",
-          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261119ngultu.jpg?2",
-          "price_info": "免費，報名方式請看活動公告",
-          "is_free": true,
-          "tags": [
-            "台語",
-            "台語站信任來源",
-            "自動核實場次"
-          ],
-          "raw_metadata": {}
-        },
-        "verification": {
-          "status": "verified",
-          "source_id": "auto_gameislearning_171533kmi94",
-          "mode": "official_rules_v1",
-          "method": "台語站為使用者指定信任的台語活動來源；重新核對單場日期、時間、地點、費用標示與報名網址。",
-          "language_evidence": "台語站活動專頁全部列為台語活動（使用者指定信任來源）",
-          "gameislearning_session_key": "2026-12-13T13:00:00+08:00",
-          "confirmed_fields": {
-            "title": "台語台咱的歌 x 囡仔頭家💥招募倒數一週！💥",
-            "start_time": "2026-12-13T13:00:00+08:00",
-            "end_time": "2026-12-13T17:00:00+08:00",
-            "venue": "中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-            "city": "臺北市",
-            "organizer": "主辦單位請見活動公告",
-            "price_info": "免費，報名方式請看活動公告",
-            "is_free": true
-          },
-          "introduction_evidence": {
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171533kmi94",
-            "checked_at": "2026-11-24T13:45:44+08:00",
-            "snapshot_sha256": "aec06003394e97fd5f5c56d1b1b6580deaf56b55b648a34eeb1df268efa53b86",
-            "method": "announcement_content",
-            "description_taigi": ""
-          },
-          "poster_evidence": {
-            "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261119ngultu.jpg?2",
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=171533kmi94",
-            "checked_at": "2026-11-24T13:45:44+08:00",
-            "snapshot_sha256": "aec06003394e97fd5f5c56d1b1b6580deaf56b55b648a34eeb1df268efa53b86"
-          }
-        }
-      },
-      "source": {
-        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=171533kmi94",
-        "title": "台語台咱的歌 x 囡仔頭家💥招募倒數一週！💥",
-        "required_text": [
-          "台語台咱的歌 x 囡仔頭家💥招募倒數一週！💥",
-          "中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-          "想來當一日囡仔頭家的小朋友，快到留言區點選報名表單😎",
-          "𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃 𓂃𓂃𓂃",
-          "公視台語台將於12月將舉辦「咱的歌 親子音樂派對」，活動內容包含音樂舞台演出、趣味闖關體驗，以及充滿童趣的囡仔頭家台語市集！「囡仔頭家台語市集」以孩子為主角，透過角色扮演與實踐，在真實生活情境中自然使用母語，並從中學習到惜物與分享。",
-          "◌時間｜2026年12月13日（日）13:00～17:00（12:00～12:30開放報到）",
-          "◌地點｜中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-          "◌招募對象｜3歲以上，12歲以下，會說台語或願意說的小朋友",
-          "◌攤位數量｜9組（免費參加，不收取攤位費 ）",
-          "☑️以個人或家庭自用的二手物品為主，例如二手書籍、玩具、文具等。",
-          "✖️不開放販售批發商品、高價物品、食品、藥品及非親子類用品。",
-          "☑️以分享、交流及趣味體驗為主，例如說故事、桌上遊戲、手作體驗等。",
-          "✖️活動內容不得使用電力、加熱設備或電子產品，也不得具危險或不適合兒童參與的項目。",
-          "◌市集進行方式｜以分享與交流為主要目的，鼓勵囡仔頭家們採取「以物易物」的方式互相交換，或採「小額現金交易」（每件商品單價須低於50元）。",
-          "◌報名期間｜即日起至11月25日（三）下午2:00截止",
-          "◌錄取通知｜2026年11月30日（一）公告於「咱的歌」、「台語兒少」臉書粉絲專頁"
-        ],
-        "checked_at": "2026-11-24T13:45:44+08:00",
-        "snapshot_sha256": "aec06003394e97fd5f5c56d1b1b6580deaf56b55b648a34eeb1df268efa53b86",
-        "automated_review": {
-          "mode": "official_rules_v1",
-          "source_type": "gameislearning",
-          "trusted_language_source": true,
-          "language_claims": [
-            {
-              "origin": "trusted_directory_policy",
-              "quote": "台語站活動專頁全部列為台語活動（使用者指定信任來源）"
-            }
-          ],
-          "registration_url": "",
-          "sessions": [
-            {
-              "start_time": "2026-12-13T13:00:00+08:00",
-              "end_time": "2026-12-13T17:00:00+08:00",
-              "venue": "中山堂生活廣場（臺北市中正區光復里延平南路83號）",
-              "address": "台北市中正區延平南路83號 中山堂生活廣場",
               "city": "臺北市"
             }
           ]
@@ -684,7 +321,7 @@
           },
           "introduction_evidence": {
             "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1719mo8ai94",
-            "checked_at": "2026-12-11T18:53:17+08:00",
+            "checked_at": "2026-12-15T23:44:31+08:00",
             "snapshot_sha256": "fe308b273e86249f477834f1df99cde2b3ca0649c967c01155fed93c96930141",
             "method": "announcement_content",
             "description_taigi": ""
@@ -692,7 +329,7 @@
           "poster_evidence": {
             "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_2611258oompo.jpg?2",
             "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1719mo8ai94",
-            "checked_at": "2026-12-11T18:53:17+08:00",
+            "checked_at": "2026-12-15T23:44:31+08:00",
             "snapshot_sha256": "fe308b273e86249f477834f1df99cde2b3ca0649c967c01155fed93c96930141"
           }
         }
@@ -744,7 +381,7 @@
           "──────────────────────────",
           "現場安排抽獎活動，歡迎共同來參與！"
         ],
-        "checked_at": "2026-12-11T18:53:17+08:00",
+        "checked_at": "2026-12-15T23:44:31+08:00",
         "snapshot_sha256": "fe308b273e86249f477834f1df99cde2b3ca0649c967c01155fed93c96930141",
         "automated_review": {
           "mode": "official_rules_v1",
@@ -770,43 +407,43 @@
       }
     },
     {
-      "activity_id": "gameislearning_1722oan8i94_20261211_1900",
-      "source_hash": "c2858b6cd2140f8660d49c0568a0a7bb1a6a3e76995540afb55a524a28a6540a",
+      "activity_id": "gameislearning_1735taaai94_20270113_1900",
+      "source_hash": "494b9a332490eac1ffa3cec94a44fb44b829bd1971f2d1b6004d6b9d003a062e",
       "activity": {
-        "id": "gameislearning_1722oan8i94_20261211_1900",
-        "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-        "description": "濟南教會 Chè-lâm Presbyterian Church in Taipei\n公開　· 所有 Facebook 的用戶和非用戶\n人數：67位，額滿為止\n講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）\n主題：Uì ohtaigi到《日花閃爍》：台語社群kah創作經驗分享\n一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。\n活動主辦人：財團法人李江却台語文教基金會\n#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
+        "id": "gameislearning_1735taaai94_20270113_1900",
+        "title": "台語sa攏有講座—拍破成就陷阱",
+        "description": "講師：陳璿丞（精神科專科醫生、析心事務所創辦人、拍台文網站開發者）\n一、看hōo清楚：為啥mi̍h愈拍拚愈忝？\n二、練：uì日常細項代誌開始，練出勇健ê頭殼\n三、出路：走無贏mā無要緊\n#配合文化部培育台語家庭計畫集點\n#文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
         "city": "臺北市",
         "district": "中山區",
         "category": "台語活動",
-        "start_time": "2026-12-11T19:00:00+08:00",
-        "end_time": "2026-12-11T21:00:00+08:00",
+        "start_time": "2027-01-13T19:00:00+08:00",
+        "end_time": "2027-01-13T21:00:00+08:00",
         "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
         "address": "台北市中山區中山南路3號 濟南教會",
         "organizer": "李江却台語文教基金會",
         "source_platform": "台語站",
-        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1722oan8i94",
-        "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
+        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1735taaai94",
+        "registration_url": "https://forms.gle/poFyRDVJrmT3SCys9",
         "price_info": "免費，報名方式請看活動公告",
         "is_free": true
       },
       "row": {
         "activity": {
-          "id": "gameislearning_1722oan8i94_20261211_1900",
-          "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-          "description": "濟南教會 Chè-lâm Presbyterian Church in Taipei\n公開　· 所有 Facebook 的用戶和非用戶\n人數：67位，額滿為止\n講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）\n主題：Uì ohtaigi到《日花閃爍》：台語社群kah創作經驗分享\n一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。\n活動主辦人：財團法人李江却台語文教基金會\n#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
+          "id": "gameislearning_1735taaai94_20270113_1900",
+          "title": "台語sa攏有講座—拍破成就陷阱",
+          "description": "講師：陳璿丞（精神科專科醫生、析心事務所創辦人、拍台文網站開發者）\n一、看hōo清楚：為啥mi̍h愈拍拚愈忝？\n二、練：uì日常細項代誌開始，練出勇健ê頭殼\n三、出路：走無贏mā無要緊\n#配合文化部培育台語家庭計畫集點\n#文化部國家語言整體發展方案支持\n台語使用比例100%\n主辦單位：李江却台語文教基金會\n協辦單位：台灣基督長老教會濟南教會",
           "city": "臺北市",
           "district": "中山區",
           "category": "台語活動",
-          "start_time": "2026-12-11T19:00:00+08:00",
-          "end_time": "2026-12-11T21:00:00+08:00",
+          "start_time": "2027-01-13T19:00:00+08:00",
+          "end_time": "2027-01-13T21:00:00+08:00",
           "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
           "address": "台北市中山區中山南路3號 濟南教會",
           "organizer": "李江却台語文教基金會",
           "source_platform": "台語站",
-          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1722oan8i94",
-          "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
-          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261125ck5fye.jpg?2",
+          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1735taaai94",
+          "registration_url": "https://forms.gle/poFyRDVJrmT3SCys9",
+          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261214779fqy.jpg?2",
           "price_info": "免費，報名方式請看活動公告",
           "is_free": true,
           "tags": [
@@ -818,15 +455,15 @@
         },
         "verification": {
           "status": "verified",
-          "source_id": "auto_gameislearning_1722oan8i94",
+          "source_id": "auto_gameislearning_1735taaai94",
           "mode": "official_rules_v1",
           "method": "台語站為使用者指定信任的台語活動來源；重新核對單場日期、時間、地點、費用標示與報名網址。",
           "language_evidence": "台語站活動專頁全部列為台語活動（使用者指定信任來源）",
-          "gameislearning_session_key": "2026-12-11T19:00:00+08:00",
+          "gameislearning_session_key": "2027-01-13T19:00:00+08:00",
           "confirmed_fields": {
-            "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
-            "start_time": "2026-12-11T19:00:00+08:00",
-            "end_time": "2026-12-11T21:00:00+08:00",
+            "title": "台語sa攏有講座—拍破成就陷阱",
+            "start_time": "2027-01-13T19:00:00+08:00",
+            "end_time": "2027-01-13T21:00:00+08:00",
             "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
             "city": "臺北市",
             "organizer": "李江却台語文教基金會",
@@ -834,40 +471,38 @@
             "is_free": true
           },
           "introduction_evidence": {
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1722oan8i94",
-            "checked_at": "2026-12-11T18:53:18+08:00",
-            "snapshot_sha256": "9f5bbd599d18738ab05e04a9b4d144874051d205dc4473523cc18b323cd0fb08",
+            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1735taaai94",
+            "checked_at": "2026-12-15T23:44:29+08:00",
+            "snapshot_sha256": "91f40da26fa50ae1d70b647b9eb72419da007770c2b51a04a55cdc0e15518bd8",
             "method": "announcement_content",
             "description_taigi": ""
           },
           "poster_evidence": {
-            "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261125ck5fye.jpg?2",
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1722oan8i94",
-            "checked_at": "2026-12-11T18:53:18+08:00",
-            "snapshot_sha256": "9f5bbd599d18738ab05e04a9b4d144874051d205dc4473523cc18b323cd0fb08"
+            "url": "https://files.gameislearning.url.tw/taigi/info-pic/8oar94_261214779fqy.jpg?2",
+            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1735taaai94",
+            "checked_at": "2026-12-15T23:44:29+08:00",
+            "snapshot_sha256": "91f40da26fa50ae1d70b647b9eb72419da007770c2b51a04a55cdc0e15518bd8"
           }
         }
       },
       "source": {
-        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=1722oan8i94",
-        "title": "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
+        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=1735taaai94",
+        "title": "台語sa攏有講座—拍破成就陷阱",
         "required_text": [
-          "Uì ohtaigi到『日花閃爍』：台語社群kah創作經驗分享",
+          "台語sa攏有講座—拍破成就陷阱",
           "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
-          "濟南教會 Chè-lâm Presbyterian Church in Taipei",
-          "公開　· 所有 Facebook 的用戶和非用戶",
-          "人數：67位，額滿為止",
-          "講師：温若喬（《日花閃爍》作者兼《浪鳥集》譯者、ohtaigi創辦人）",
-          "主題：Uì ohtaigi到《日花閃爍》：台語社群kah創作經驗分享",
-          "一个細漢時無leh講台語ê囡仔，國中開始學台文，大學開始經營台語文社群，到tann 20萬人跟tuè，koh kā社群內容「台語的美麗詞彙」系列寫做詩集，出版八個月迎來十刷——tsit个過程ê心情到底是按怎？Tsit場演講，温若喬beh來分享tsit tsuā路ê經驗kah感想，mā會現場讀詩、hām逐家交流伊台文寫作ê理路。",
-          "活動主辦人：財團法人李江却台語文教基金會",
-          "#配合文化部培育台語家庭計畫集點 #文化部國家語言整體發展方案支持",
+          "講師：陳璿丞（精神科專科醫生、析心事務所創辦人、拍台文網站開發者）",
+          "一、看hōo清楚：為啥mi̍h愈拍拚愈忝？",
+          "二、練：uì日常細項代誌開始，練出勇健ê頭殼",
+          "三、出路：走無贏mā無要緊",
+          "#配合文化部培育台語家庭計畫集點",
+          "#文化部國家語言整體發展方案支持",
           "台語使用比例100%",
           "主辦單位：李江却台語文教基金會",
           "協辦單位：台灣基督長老教會濟南教會"
         ],
-        "checked_at": "2026-12-11T18:53:18+08:00",
-        "snapshot_sha256": "9f5bbd599d18738ab05e04a9b4d144874051d205dc4473523cc18b323cd0fb08",
+        "checked_at": "2026-12-15T23:44:29+08:00",
+        "snapshot_sha256": "91f40da26fa50ae1d70b647b9eb72419da007770c2b51a04a55cdc0e15518bd8",
         "automated_review": {
           "mode": "official_rules_v1",
           "source_type": "gameislearning",
@@ -878,132 +513,13 @@
               "quote": "台語站活動專頁全部列為台語活動（使用者指定信任來源）"
             }
           ],
-          "registration_url": "https://forms.gle/ga8ouZJ6NDLSoCLB9",
+          "registration_url": "https://forms.gle/poFyRDVJrmT3SCys9",
           "sessions": [
             {
-              "start_time": "2026-12-11T19:00:00+08:00",
-              "end_time": "2026-12-11T21:00:00+08:00",
+              "start_time": "2027-01-13T19:00:00+08:00",
+              "end_time": "2027-01-13T21:00:00+08:00",
               "venue": "濟南教會（台北市中山南路3號，主日學教室）台北火車頭kah捷運「善導寺」站附近",
               "address": "台北市中山區中山南路3號 濟南教會",
-              "city": "臺北市"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "activity_id": "gameislearning_1724ujapi187_20261212_1000",
-      "source_hash": "77c4a86a4144143ae9eb33b449015b2a63b30ea8014aa0a8b4d25969eed45ae8",
-      "activity": {
-        "id": "gameislearning_1724ujapi187_20261212_1000",
-        "title": "台語文化講堂～ 臺灣傳統建築中的文化內涵",
-        "description": "臺灣傳統建築中的文化內涵～\n特別邀請 鄭勝吉老師 蒞臨演講\n傳統建築除可從格局、形式、裝飾特色等外顯樣貌，蘊含建築工藝美學與藝術，擇地安住的風水概念、格局形式的安排規矩、裝飾布置的造型意涵、乃至於木雕石雕中的諸多故事，隱涵的深厚文化底蘊，更具魅力，本次特別邀請到研究傳統建築文化史蹟的專家鄭勝吉老師，與大家分享傳統建築的文化內涵，共同來培養欣賞傳統建築的樂趣！\n⏰️時間：115/12/12(六) 10:00~12:00\n🏠地點：臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)\n文化部培育台語家庭計畫集點活動\n請先報名，以利人數掌握。謝謝！\n社團法人台灣台語文化協會 邀請您",
-        "city": "臺北市",
-        "district": "大安區",
-        "category": "台語故事",
-        "start_time": "2026-12-12T10:00:00+08:00",
-        "end_time": "2026-12-12T12:00:00+08:00",
-        "venue": "臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-        "address": "台北市大安區臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-        "organizer": "社團法人台灣台語文化協會",
-        "source_platform": "台語站",
-        "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1724ujapi187",
-        "registration_url": "https://www.beclass.com/rid=31529026b01d1bae8f6d",
-        "price_info": "免費，報名方式請看活動公告",
-        "is_free": true
-      },
-      "row": {
-        "activity": {
-          "id": "gameislearning_1724ujapi187_20261212_1000",
-          "title": "台語文化講堂～ 臺灣傳統建築中的文化內涵",
-          "description": "臺灣傳統建築中的文化內涵～\n特別邀請 鄭勝吉老師 蒞臨演講\n傳統建築除可從格局、形式、裝飾特色等外顯樣貌，蘊含建築工藝美學與藝術，擇地安住的風水概念、格局形式的安排規矩、裝飾布置的造型意涵、乃至於木雕石雕中的諸多故事，隱涵的深厚文化底蘊，更具魅力，本次特別邀請到研究傳統建築文化史蹟的專家鄭勝吉老師，與大家分享傳統建築的文化內涵，共同來培養欣賞傳統建築的樂趣！\n⏰️時間：115/12/12(六) 10:00~12:00\n🏠地點：臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)\n文化部培育台語家庭計畫集點活動\n請先報名，以利人數掌握。謝謝！\n社團法人台灣台語文化協會 邀請您",
-          "city": "臺北市",
-          "district": "大安區",
-          "category": "台語故事",
-          "start_time": "2026-12-12T10:00:00+08:00",
-          "end_time": "2026-12-12T12:00:00+08:00",
-          "venue": "臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-          "address": "台北市大安區臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-          "organizer": "社團法人台灣台語文化協會",
-          "source_platform": "台語站",
-          "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1724ujapi187",
-          "registration_url": "https://www.beclass.com/rid=31529026b01d1bae8f6d",
-          "cover_image": "https://files.gameislearning.url.tw/taigi/info-pic/ibps187_261201es06fs.jpg?2",
-          "price_info": "免費，報名方式請看活動公告",
-          "is_free": true,
-          "tags": [
-            "台語",
-            "台語站信任來源",
-            "自動核實場次"
-          ],
-          "raw_metadata": {}
-        },
-        "verification": {
-          "status": "verified",
-          "source_id": "auto_gameislearning_1724ujapi187",
-          "mode": "official_rules_v1",
-          "method": "台語站為使用者指定信任的台語活動來源；重新核對單場日期、時間、地點、費用標示與報名網址。",
-          "language_evidence": "台語站活動專頁全部列為台語活動（使用者指定信任來源）",
-          "gameislearning_session_key": "2026-12-12T10:00:00+08:00",
-          "confirmed_fields": {
-            "title": "台語文化講堂～ 臺灣傳統建築中的文化內涵",
-            "start_time": "2026-12-12T10:00:00+08:00",
-            "end_time": "2026-12-12T12:00:00+08:00",
-            "venue": "臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-            "city": "臺北市",
-            "organizer": "社團法人台灣台語文化協會",
-            "price_info": "免費，報名方式請看活動公告",
-            "is_free": true
-          },
-          "introduction_evidence": {
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1724ujapi187",
-            "checked_at": "2026-12-11T18:53:16+08:00",
-            "snapshot_sha256": "eac674989a047144639a09afe075da6bed7b17bfdce8b2d357006050fe1bc223",
-            "method": "announcement_content",
-            "description_taigi": ""
-          },
-          "poster_evidence": {
-            "url": "https://files.gameislearning.url.tw/taigi/info-pic/ibps187_261201es06fs.jpg?2",
-            "source_url": "https://www.gameislearning.url.tw/taigi-info.php?news=1724ujapi187",
-            "checked_at": "2026-12-11T18:53:16+08:00",
-            "snapshot_sha256": "eac674989a047144639a09afe075da6bed7b17bfdce8b2d357006050fe1bc223"
-          }
-        }
-      },
-      "source": {
-        "url": "https://www.gameislearning.url.tw/taigi-info.php?news=1724ujapi187",
-        "title": "台語文化講堂～ 臺灣傳統建築中的文化內涵",
-        "required_text": [
-          "台語文化講堂～ 臺灣傳統建築中的文化內涵",
-          "臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-          "臺灣傳統建築中的文化內涵～",
-          "特別邀請 鄭勝吉老師 蒞臨演講",
-          "傳統建築除可從格局、形式、裝飾特色等外顯樣貌，蘊含建築工藝美學與藝術，擇地安住的風水概念、格局形式的安排規矩、裝飾布置的造型意涵、乃至於木雕石雕中的諸多故事，隱涵的深厚文化底蘊，更具魅力，本次特別邀請到研究傳統建築文化史蹟的專家鄭勝吉老師，與大家分享傳統建築的文化內涵，共同來培養欣賞傳統建築的樂趣！",
-          "⏰️時間：115/12/12(六) 10:00~12:00",
-          "🏠地點：臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-          "文化部培育台語家庭計畫集點活動",
-          "請先報名，以利人數掌握。謝謝！",
-          "社團法人台灣台語文化協會 邀請您"
-        ],
-        "checked_at": "2026-12-11T18:53:16+08:00",
-        "snapshot_sha256": "eac674989a047144639a09afe075da6bed7b17bfdce8b2d357006050fe1bc223",
-        "automated_review": {
-          "mode": "official_rules_v1",
-          "source_type": "gameislearning",
-          "trusted_language_source": true,
-          "language_claims": [
-            {
-              "origin": "trusted_directory_policy",
-              "quote": "台語站活動專頁全部列為台語活動（使用者指定信任來源）"
-            }
-          ],
-          "registration_url": "https://www.beclass.com/rid=31529026b01d1bae8f6d",
-          "sessions": [
-            {
-              "start_time": "2026-12-12T10:00:00+08:00",
-              "end_time": "2026-12-12T12:00:00+08:00",
-              "venue": "臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
-              "address": "台北市大安區臺北市立圖書館總館9樓多功能教室(台北市建國南路二段125號)",
               "city": "臺北市"
             }
           ]
@@ -1084,10 +600,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-15T19:30:00+08:00",
@@ -1200,10 +716,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-16T19:30:00+08:00",
@@ -1316,10 +832,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-22T19:30:00+08:00",
@@ -1432,10 +948,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-23T19:30:00+08:00",
@@ -1548,10 +1064,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-16T14:30:00+08:00",
@@ -1664,10 +1180,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-17T14:30:00+08:00",
@@ -1780,10 +1296,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-23T14:30:00+08:00",
@@ -1896,10 +1412,10 @@
           "開放時間： 演出前30分鐘可進場館（需視場館實際情況而定） 演出全長：160分鐘（含20分鐘中場休息） 字幕語言：全劇大量台語發音，週五晚場提供華文字幕",
           "【臺北演出場次】 📌 2027. 01.15㊄ — 01.24㊐ 於 臺北城市舞台 熱烈加開兩週共八場演出。 📌 購 買城市舞台享套票優惠 🏚️ 週五晚上、週六晚上場次，家庭套票（2張以上）85折熱賣中 🏚️ 【溫馨提醒】 📌 本劇演出有大量台語及地方口語，若有字幕觀賞需求，建議優先選擇週五晚間的字幕場次，以獲得更完整的觀劇體驗 。 吳念真 編劇 ‧導演 復刻記憶 回望年少之路的愛與遺憾 林美秀 X 羅北安 X 謝銘祐 重量級卡司 演繹大時代的迫不得已 當我把最大部份的愛都放在你這裡之後， 我能給其他人的，也只是零碎的。 【劇情簡介】 我記得那裡有火車、有切仔麵…… 還有一個胖胖的女人，不是在笑，就是在流淚…… 五○年代，三個北漂青年懷抱著希望，在現實與苦戀中，一步步找尋生命的出路。 他們在台北的鐵工廠裡學習討生活，熬過貧窮、責罵與老闆的拳打腳踢，也將那些說不出口的夢想藏進心底。 日子就在高溫與粗活中一天天流逝...... 支撐著他們的，是老闆娘端上的一碗熱麵、是深夜裡為他們亮著的燈，讓異鄉的日子多了一份家的溫暖； 也是麵店女孩回眸時的一抹微笑，讓艱苦的歲月有了盼望，讓青春有了模樣。 直到那個夜晚，改變了所有人的命運。 多年後，重逢的那一天，往事一一浮現。 原來那些關於友情、恩情與愛情的記憶， 始終深藏心底，從未離去...... 【 各界好評】 ✨ 經典口碑｜跨越近20年的感動 ▪︎ 自2007年至2015年間二度全台巡演73場，吸引近7萬5千名觀眾走進劇場，成為綠光劇團深受觀眾喜愛的經典作品。 ▪︎ 2007年《自由時報》 評論劇情以小人物為主，卻能讓觀眾高度投入，展現吳念真對台灣庶民生活與人性情感的深刻描寫。 ▪︎ 2008年《PAR表演藝術》 認為《人間條件三》不同於一般商業劇場追求快速娛樂，而是以 緩慢、深沉的方式累積情感 。 ▪︎ 2015年《表演藝術評論台》 從文字與小人物的情感出發，看見吳念真如何將 個人生命經驗轉化為台灣人的集體記憶 。 ✨ 2026媒體聚焦推薦 ▪︎ 《PAR表演藝術雜誌》｜ 吳念真用情最深之作，實景舞台重現老台北！ 跨世代實力派演員同台飆戲，以充滿張力的表演，道出台灣庶民社會的人情世故；劇場少見的大規模實景，重現老台北的街道與生活記憶。 ▪︎ 《自由時報》｜ 大時代的小人物，跨越世代的青春共鳴！ 從離鄉打拚的夢想，到貧窮、現實與愛情的無奈，描繪台灣上一代的青春歲月。 即使相隔半世紀，依然能觸動不同世代的生命經驗。 ▪︎ 《中央社》｜ 林美秀重返經典角色，連演員都被劇本感動落淚！ 林美秀與羅北安再度同台，以細膩真摯的演技重現市井人物的悲歡。 吳念真筆下深刻動人的情感，就連演員在排練時也難忍淚水。 ✨ 觀眾感動推薦｜2026真實觀劇口碑 ▪︎ 「舞台劇竟有電影般的質感！燈光、佈景與火車轉場令人驚豔。」 ▪︎ 「林美秀的演技太震撼！角色就像真實活在眼前，根本就像是住在街道上的老闆娘。」 ▪︎ 「看盡人生百態與無奈，綠光劇團詮釋的青春、親情與遺憾，彷彿也是自己的故事。」 ▪︎ 「 吳導的謝幕是最動人的儀式感，溫暖而有力量，讓感動久久無法散去。」 ▪︎ 「 故事從又賣力又如鬧劇般混亂開場說起，超級值得進劇場看如同精緻影集的舞台劇。」 ▪︎ 「 熟悉的火車聲，承載著夢想，也串連著小人物的酸甜苦辣，非常喜歡開場/結尾與火車轉場這兩個設計。」 🏚️ 周邊商品 演出現場販售 節目單、限定T 恤 及 精選周邊商品 ，歡迎至前台販售區選購。 ◆ 每場演出限量販售，售完為止。 ◆ 商品品項依現場販售內容為準。 🏚️ 不可不買的海報特典 《人間條件三》限定海報特典（直式款），每張皆有專屬編號，僅於演出現場限量販售，世僅珍藏價值高！ ◆ 每張票券每場一人限購 5 張，僅限持該場次演出票券之觀眾購買。 ◆ 每場限量販售，售完為止。 ◆ 請於入場後至前台販售區購買。 【每一場人間條件都不想錯過？】 【 加入「綠光之友」 享受會員好康，你就是綠光的VIP 】 終身會員費 NT$500 (郵資費另計) 最新演出優先購票選位，享有八折至八五折優惠 現場購買綠光周邊商品享最優惠價、不定期舉辦會員限定活動 立即加入綠光劇團 終身會員 了解更多 會員福利與申辦詳情 更多資訊請追蹤 綠光劇團 社群媒體 FB 粉絲專頁 、 Instagram 、 YouTube 主辦單位｜綠光創藝股份有限公司 合作單位｜中華郵政、台灣安寧照顧基金會、京盛宇 、南法香頌、高雄市立圖書館 【 演職人員名單】 導演、編劇｜吳念真 執行導演｜李明澤 藝術監督｜柯一正、吳念真 演員｜ 柯一正、吳念真、林美秀、羅北安、謝銘祐、林雨宣、楊景翔、廖邱堃、彭浩秦、古辛、吳驊恩 廖君茲、周聖博、許家瑋、陳家寶、劉紹群、雙伊蓮、林怡宣、李筠媗、王雅萍（台北場） 舞台設計｜曾蘇銘 燈光設計｜鄭智謙 舞台監督｜鐘崇仁 舞台技術指導｜曾嘉生 音樂設計｜聶琳 服裝設計｜陳玟良 燈光技術指導｜吳炳翰 音響技術指導｜陳韋錡、陳旭華（台中場） 主視覺設計： 海報設計｜方序中 ＠究方社 插畫繪製｜許皓程 劇照攝影｜張大魯 主視覺攝影｜李佳璇 主視覺攝影統籌｜蔡建男 美術設計｜羅湛、蔡建男 演出錄影｜莊知耕及其團隊 影片拍攝｜莊知耕、許宏耀、劉書豪、尤哲清、廖韋盛、張宇勛 影片統籌｜翁綵彤 行銷協力｜葉俊甫、孫興懿、初生戲劇工作室（台中） 【綠光劇團】 創意顧問｜吳靜吉 藝術監督｜吳念真、柯一正 劇團團長｜吳定謙、行政總監｜陳希聖 製作經理｜官家如、執行製作｜王薏茹、駱可諠 【綠光創藝股份有限公司】 董事長｜吳念真 董事總經理｜黃韻玲 內容開發總監｜吳定謙 財務經理｜吳青純、會計｜陳宥蓁 行銷經理｜蔣秀亞、行銷副理｜陳良瑜 行銷宣傳｜沈珈樺、票務統籌｜陳冠綸 行政經理｜黃乃娟、場館營運專員｜鄭睿芸 策略商務暨版權總監/董事長特助｜蕭旭甫 董事總經理行政特助｜林旻潔 反拍製造事業部 ｜團長｜盧崇瑋 創新事業發展部 ｜經理｜廖司渟 C MUSICAL製作｜ 藝術總監｜張芯慈、營運經理｜黃肇璟、營運專員｜汪庭瑄 製作專員｜詹宜玫、票務專案｜張芯瑜"
         ],
-        "checked_at": "2026-12-11T18:59:36+08:00",
-        "snapshot_sha256": "7b71083ae41733d8b893bc7fefb988a1d10914bedb6e8d73952d4d04e6f969ca",
-        "api_checked_at": "2026-12-11T18:59:34+08:00",
-        "api_snapshot_sha256": "25b5ac1a88787f60305c4294180476396bd40fe8ebb4f125c6d622065d23379f",
+        "checked_at": "2026-12-15T23:52:12+08:00",
+        "snapshot_sha256": "1424d65de123e59091f41559af8cf909d16be56babb00b416decd8d8be426c48",
+        "api_checked_at": "2026-12-15T23:52:10+08:00",
+        "api_snapshot_sha256": "a45edc4a60e1276f2632ab8a5f21233fc757e7ff46daaf429299bb3ecf1a9ff4",
         "opentix_sessions": [
           {
             "start_time": "2027-01-24T14:30:00+08:00",
@@ -2013,10 +1529,10 @@
           "本節目適合「2歲～10歲」親子家庭共賞 🐰 ※ 即日起至開演當天 ※ 米特Line好友優惠 9折 優惠 🔥 ✨ 點擊連結加入米特動物樂園LINE@好友，領取專屬優惠碼： https://lin.ee/ltT0NA9 ✨ ★【2024 MUZIKids兒童古典音樂節】首演，創演前三個月完售佳績！ ★【2025 好評回歸票券秒殺】國家兩廳院實驗劇場，七場五小時完售！ ★【2026 口碑爆棚再加演】票房熱銷，半年內8,000名觀眾參與！ → 點我看觀眾好評回饋 ← #米特動物樂園 ✦ 家長們最想知道的事 ✦ Q1｜孩子幾歲適合觀賞？ 《Do Re Mi 喜咧兜？》建議 2 – 10 歲的孩子與家人親子共賞！全長約 60 分鐘，沒有中場休息。結合生動的故事、音樂與趣味互動，無論是第一次走進劇場，還是已經有觀演經驗的孩子，都能輕鬆跟著動物們一起展開音樂冒險！ Q2｜不會說台語，也能看懂演出嗎？ 當然可以！《Do Re Mi 喜咧兜？》結合華語與台語，透過角色間的趣味互動、豐富的肢體表演與音樂，讓孩子即使不熟悉台語，也能跟著劇情與肢體表演享受演出，在歡笑中自然接觸台語！ Q3｜沒有接觸過古典音樂，也適合觀賞嗎？ 非常適合！四位動物好朋友透過四種薩克斯風，將古典音樂與熟悉的旋律融入劇情故事裡。不需要任何音樂基礎，也能在故事與互動中感受音樂的魅力，享受一場充滿驚喜的親子音樂會！ ✦ 給孩子們的第一場音樂會 ✦ 給孩子看的兒童劇很多，但真正從孩子的角度出發、為他們設計的音樂會，卻很少。 《Do Re Mi 喜咧兜？》將音樂融入戲劇、故事與互動，細心考量孩子的專注力與理解方式，讓第一次走進劇場的體驗，成為一場充滿歡笑與驚喜的冒險。 原來，聽音樂會可以這麼好玩！ ✦ 用音樂，跨越語言的距離 ✦ 故事裡的兔子邦妮，跟許多孩子一樣，一開始也聽不懂台語。 但透過音樂、故事與肢體互動，邦妮逐漸理解其他動物，也發現音樂能跨越語言的隔閡。 台下的孩子將跟著邦妮的視角展開冒險，即使不懂台語，也能自然融入劇情。我們希望透過有趣的故事與音樂，讓孩子從好奇開始，慢慢親近台語。 ✦ 三年40場，走遍臺灣陪伴孩子的音樂劇場 ✦ 2024年《Do Re Mi 喜咧兜？》， 第一場演出從Muzikids兒童古典音樂節出發 三 年來，我們帶著四隻動物走過臺北、新北、臺南、雲林、澎湖，《Do Re Mi 喜咧兜？》在孩子的笑聲與家長的支持中，即將迎來 第40場 演出！ 這一次，我們將繼續前往高雄、臺中、宜蘭、臺北，讓更多大小朋友一起走進劇場，留下屬於自己的「第一場音樂會」！ 【劇情介紹】 動物也會吹樂器？語言不通就沒辦法溝通？ 四位動物好朋友 X 四種薩克斯風， 讓孩子們喜歡聽、大人們放鬆聽， 一起踏上尋找Do Re Mi的旅程 —— 在一個陽光明媚的日子，可愛的邦妮帶著好奇又勇敢的心，踏入了神秘的森林，沒想到就這樣迷路了！邦尼四處尋找回家道路的過程中，遇見三位米特動物樂園的居民——里歐、泰格與法克斯，當大家苦惱於語言不同、無法溝通時，音樂的力量將如何幫助動物們傳達心意？動物們又是如何建立友誼、攜手解決路上的重重困難？快跟著動物夥伴們的腳步展開冒險，一起探索充滿驚喜與樂趣的世界吧！ ＊本作獲 文化部國家語言整體發展方案支持 ， 更多節目介紹請見： https://lihi2.com/o5Q0T ＊本演出配合文化部「培育台語家庭計畫」集點活動，歡迎台語家庭一起來看戲、累積學習點數！ 網紅 諾樂兄妹：「覺得音樂和劇情搭配得很好， 小朋友看得入迷、大人也看得很開心！ 」 網紅Ariel高魚兒：「真心推薦 孩子的第一場音樂劇！ 兩歲的孩子全程超級專注，非常喜歡！」 暢銷作家鄭雲龍：「謝謝米特動物樂園， 讓家庭可以走入音樂、親近音樂 ，一起享受演出的美好，下次還要再來！」 「覺得有國語和台語穿插非常棒，台詞也很生活化；而劇中 邦妮的角色就有點類似台語小翻譯 ，所以 就算小孩聽不太懂，還是可以有所學習 ，很喜歡！」 「謝謝有這麼棒的音樂與劇情， 在孩子心中種下了音樂種子 。」 「表演非常精彩， 不到一歲的寶寶也看完整場沒有失控！ 」 「 大人小孩都很有共鳴 的曲目融合故事，真的很適合親子一起觀賞！」 「兒子看得好專心～ 雖然聽不太懂台語，但是從頭笑到尾！ 」 「小朋友看完，謝幕後立刻喊『還要！』， 手刀加碼再買一場！ 」 「音樂好聽、戲劇好看，再加上動物們邊吹薩克斯風邊跳舞，真的太精彩！」 【感謝各大媒體報導】 PAR表演藝術雜誌 - 文化部推台語主流化 米特音樂劇免費開播 立報傳媒 - 台語音樂劇《Do Re Mi 喜咧兜？》熱賣加演 4月再現奇幻冒險 自由時報 - 米特親子音樂劇場DO RE MI 喜咧兜？ 明年全台巡演 Yahoo!新聞 - 台語劇《Do Re Mi 喜咧兜？》 中秋假期登場 中央社 - 米特動物樂園音樂劇講台語 傳遞友誼與勇氣 鏡新聞 - 「給孩子的第一場音樂會」：米特動物樂園用故事種下音樂種子 【團隊介紹】 米特動物樂園 MIT Animals Paradise 2013年成立的MIT米特薩克斯風重奏團，為全臺唯一連續8年獲 「TAIWAN TOP」 殊榮，且表演形式豐富多元的薩克斯風團隊！ 旗下親子音樂劇團「米特動物樂園」則緣起於2017年，擅長將專業薩克斯風演奏結合生動有趣的劇場互動演出，陪伴許多家庭共度美好的親子時光！至今於全台各地演出多場，包含北／中／南新光三越各館、故宮南院、各政府【兒童藝術節】、【衛武營藝企學】、【宜蘭國際童玩節】等，更曾於香港舉辦兒童慈善音樂會。 第一號作品《謎之音樂廳》，於2023年六月受邀參與衛武營【藝企學】學習推廣計畫，兩日三場演出，累計超過兩千名觀眾。第二號作品《薩克歷險記》，於2023年八月受邀於【華山表演藝術節】擔任壓軸演出團隊，並於2024年七月受邀擔任【宜蘭國際童玩節】國際級專業亮點團隊，演出場場爆滿。第三號作品《Do Re Mi 喜咧兜？》，於2024年八月【MUZIKids兒童古典音樂節】首演，隔年於實驗劇場三天連演七場，開賣當日五小時內火速完售，一票難求再創高人氣！第四號作品《表演廳的秘密》，於2025年七月【MUZIKids兒童古典音樂節】演出，成為該音樂節首檔完售節目，開賣即引發熱烈關注。年底加開場次，於一小時內全數售罄，再次展現作品的高人氣與市場號召力。 【演出人員介紹】 法克斯 ♪ 高音薩克斯風｜黃昶翰 泰格 ♪ 中音薩克斯風｜陳柏碩 邦妮 ♪ 次中音薩克斯風｜林孟萱 里歐 ♪ 上低音薩克斯風｜張志宇 編導／陳依孝 陳依孝是一位擁有超過20年劇場編導經驗的專業人士，後轉型為電視電影編劇、戲劇表演老師和歌詞創作者。他在學生時代參與樂團演出，培養對音樂的熱愛。陳依孝擅長將音樂與戲劇表演完美結合，在2006年的《薔薇谷》和2009年的《愛情里程》中擔任編導，並帶來引人入勝的演出，引起轟動。現為華納版權的詞作者和自由編劇。擁有豐富的劇本編劇和戲劇製作經驗，包括參與公視人生劇展、客家電視台電視電影等多部作品，也曾製作多部原創歌舞劇和舞臺劇，展現多樣化的才華。 【製作團隊】 監製｜陳冠文 編導｜陳依孝 演員｜黃昶翰、陳柏碩、林孟萱、張志宇 技術統籌｜怪室製作設計 舞台設計｜山峸製作設計 燈光設計｜蘇耕立 視覺設計｜森月創意 Verona 動畫設計｜陳靖雲 服裝設計｜狂人工作室－鍾沐真 郭孟凡 製作人｜陳雯真 製作統籌｜蕭藝萱 行銷執行｜蕭郁瀞 品牌公關｜劉鎔慈 票務｜陳元瑜 【 演出及合作單位 】 主辦單位｜ MIT米特薩克斯風重奏團 演出單位｜ 米特動物樂園 贊助單位｜ 國藝會、臺北市政府文化局、森月創意、myFirst、Yamaha 台灣山葉音樂 品牌合作｜ 親子天下、京站時尚廣場 Qsquare、誠品人、中友百貨公司、NOKE 忠泰樂生活 宣傳協力｜ 凱基銀行、陸府生活美學教育基金會、55688 台灣大車隊、好樣本事股份有限公司、Muzikids、布布童鞋、DollBao 逗寶質感媽媽生活解方 特別感謝｜ 台新銀行文化藝術基金會、臺中福華大飯店 公益支持｜ 財團法人臺中市私立嘉磐慈善基金會、早產兒基金會、教育部樂器銀行",
           "★開放時間：演出前30分鐘開放觀眾進場。 ★ 演出全長：演出長度約60分鐘，無中場休息。 ★ 本節目約 70% 內容將以台語演出。 ★ 到場注意事項： ◎ 本節目不分年齡，均為一人一票、 對號入場。 ◎ 本節目適合2歲以上，親子共賞。 ◎演出結束後將舉辦動物拍照見面會，名額有限，詳細資訊請鎖定米特動物樂園粉絲專頁。 ◎演出進行中非主辦單位人員請勿拍照、錄音、錄影。 ◎遲到觀眾與中途離席者，須配合館方規定入場，造成不便敬請見諒。 ◎演出同步攝／錄影，購票欣賞演出即代表您同意個人肖像權可供主辦單位公開使用。 ◎更多節目資訊及優惠，請鎖定米特動物樂園粉絲專頁： https://lihi2.com/Qci3r 、 https://lihi2.com/5kSdq ◎主辦單位保留所有活動異動權與解釋權。 ◎購票前請詳閱注意事項，購票欣賞演出視為同意所有活動注意事項。"
         ],
-        "checked_at": "2026-12-11T18:59:23+08:00",
-        "snapshot_sha256": "600cfd369bb967faabfc7c5abaf7a7d22ee4c7c90bcc240dcce8d81ccc25117e",
-        "api_checked_at": "2026-12-11T18:55:24+08:00",
-        "api_snapshot_sha256": "1ccbaba57b4f9b2e8dd43737cbb179294e9e37307b32768d09664f7063ec828b",
+        "checked_at": "2026-12-15T23:51:49+08:00",
+        "snapshot_sha256": "d2f571fe4186765d577ee12c6c8e50c9f244cfdd1a2f0ca75134eff599aa5296",
+        "api_checked_at": "2026-12-15T23:46:46+08:00",
+        "api_snapshot_sha256": "e5d2ed0a736ed709b8686042f5c33d9758ec985eb5c85a44bbf1edbae6acf694",
         "opentix_sessions": [
           {
             "start_time": "2027-01-08T19:30:00+08:00",
@@ -2128,10 +1644,10 @@
           "本節目適合「2歲～10歲」親子家庭共賞 🐰 ※ 即日起至開演當天 ※ 米特Line好友優惠 9折 優惠 🔥 ✨ 點擊連結加入米特動物樂園LINE@好友，領取專屬優惠碼： https://lin.ee/ltT0NA9 ✨ ★【2024 MUZIKids兒童古典音樂節】首演，創演前三個月完售佳績！ ★【2025 好評回歸票券秒殺】國家兩廳院實驗劇場，七場五小時完售！ ★【2026 口碑爆棚再加演】票房熱銷，半年內8,000名觀眾參與！ → 點我看觀眾好評回饋 ← #米特動物樂園 ✦ 家長們最想知道的事 ✦ Q1｜孩子幾歲適合觀賞？ 《Do Re Mi 喜咧兜？》建議 2 – 10 歲的孩子與家人親子共賞！全長約 60 分鐘，沒有中場休息。結合生動的故事、音樂與趣味互動，無論是第一次走進劇場，還是已經有觀演經驗的孩子，都能輕鬆跟著動物們一起展開音樂冒險！ Q2｜不會說台語，也能看懂演出嗎？ 當然可以！《Do Re Mi 喜咧兜？》結合華語與台語，透過角色間的趣味互動、豐富的肢體表演與音樂，讓孩子即使不熟悉台語，也能跟著劇情與肢體表演享受演出，在歡笑中自然接觸台語！ Q3｜沒有接觸過古典音樂，也適合觀賞嗎？ 非常適合！四位動物好朋友透過四種薩克斯風，將古典音樂與熟悉的旋律融入劇情故事裡。不需要任何音樂基礎，也能在故事與互動中感受音樂的魅力，享受一場充滿驚喜的親子音樂會！ ✦ 給孩子們的第一場音樂會 ✦ 給孩子看的兒童劇很多，但真正從孩子的角度出發、為他們設計的音樂會，卻很少。 《Do Re Mi 喜咧兜？》將音樂融入戲劇、故事與互動，細心考量孩子的專注力與理解方式，讓第一次走進劇場的體驗，成為一場充滿歡笑與驚喜的冒險。 原來，聽音樂會可以這麼好玩！ ✦ 用音樂，跨越語言的距離 ✦ 故事裡的兔子邦妮，跟許多孩子一樣，一開始也聽不懂台語。 但透過音樂、故事與肢體互動，邦妮逐漸理解其他動物，也發現音樂能跨越語言的隔閡。 台下的孩子將跟著邦妮的視角展開冒險，即使不懂台語，也能自然融入劇情。我們希望透過有趣的故事與音樂，讓孩子從好奇開始，慢慢親近台語。 ✦ 三年40場，走遍臺灣陪伴孩子的音樂劇場 ✦ 2024年《Do Re Mi 喜咧兜？》， 第一場演出從Muzikids兒童古典音樂節出發 三 年來，我們帶著四隻動物走過臺北、新北、臺南、雲林、澎湖，《Do Re Mi 喜咧兜？》在孩子的笑聲與家長的支持中，即將迎來 第40場 演出！ 這一次，我們將繼續前往高雄、臺中、宜蘭、臺北，讓更多大小朋友一起走進劇場，留下屬於自己的「第一場音樂會」！ 【劇情介紹】 動物也會吹樂器？語言不通就沒辦法溝通？ 四位動物好朋友 X 四種薩克斯風， 讓孩子們喜歡聽、大人們放鬆聽， 一起踏上尋找Do Re Mi的旅程 —— 在一個陽光明媚的日子，可愛的邦妮帶著好奇又勇敢的心，踏入了神秘的森林，沒想到就這樣迷路了！邦尼四處尋找回家道路的過程中，遇見三位米特動物樂園的居民——里歐、泰格與法克斯，當大家苦惱於語言不同、無法溝通時，音樂的力量將如何幫助動物們傳達心意？動物們又是如何建立友誼、攜手解決路上的重重困難？快跟著動物夥伴們的腳步展開冒險，一起探索充滿驚喜與樂趣的世界吧！ ＊本作獲 文化部國家語言整體發展方案支持 ， 更多節目介紹請見： https://lihi2.com/o5Q0T ＊本演出配合文化部「培育台語家庭計畫」集點活動，歡迎台語家庭一起來看戲、累積學習點數！ 網紅 諾樂兄妹：「覺得音樂和劇情搭配得很好， 小朋友看得入迷、大人也看得很開心！ 」 網紅Ariel高魚兒：「真心推薦 孩子的第一場音樂劇！ 兩歲的孩子全程超級專注，非常喜歡！」 暢銷作家鄭雲龍：「謝謝米特動物樂園， 讓家庭可以走入音樂、親近音樂 ，一起享受演出的美好，下次還要再來！」 「覺得有國語和台語穿插非常棒，台詞也很生活化；而劇中 邦妮的角色就有點類似台語小翻譯 ，所以 就算小孩聽不太懂，還是可以有所學習 ，很喜歡！」 「謝謝有這麼棒的音樂與劇情， 在孩子心中種下了音樂種子 。」 「表演非常精彩， 不到一歲的寶寶也看完整場沒有失控！ 」 「 大人小孩都很有共鳴 的曲目融合故事，真的很適合親子一起觀賞！」 「兒子看得好專心～ 雖然聽不太懂台語，但是從頭笑到尾！ 」 「小朋友看完，謝幕後立刻喊『還要！』， 手刀加碼再買一場！ 」 「音樂好聽、戲劇好看，再加上動物們邊吹薩克斯風邊跳舞，真的太精彩！」 【感謝各大媒體報導】 PAR表演藝術雜誌 - 文化部推台語主流化 米特音樂劇免費開播 立報傳媒 - 台語音樂劇《Do Re Mi 喜咧兜？》熱賣加演 4月再現奇幻冒險 自由時報 - 米特親子音樂劇場DO RE MI 喜咧兜？ 明年全台巡演 Yahoo!新聞 - 台語劇《Do Re Mi 喜咧兜？》 中秋假期登場 中央社 - 米特動物樂園音樂劇講台語 傳遞友誼與勇氣 鏡新聞 - 「給孩子的第一場音樂會」：米特動物樂園用故事種下音樂種子 【團隊介紹】 米特動物樂園 MIT Animals Paradise 2013年成立的MIT米特薩克斯風重奏團，為全臺唯一連續8年獲 「TAIWAN TOP」 殊榮，且表演形式豐富多元的薩克斯風團隊！ 旗下親子音樂劇團「米特動物樂園」則緣起於2017年，擅長將專業薩克斯風演奏結合生動有趣的劇場互動演出，陪伴許多家庭共度美好的親子時光！至今於全台各地演出多場，包含北／中／南新光三越各館、故宮南院、各政府【兒童藝術節】、【衛武營藝企學】、【宜蘭國際童玩節】等，更曾於香港舉辦兒童慈善音樂會。 第一號作品《謎之音樂廳》，於2023年六月受邀參與衛武營【藝企學】學習推廣計畫，兩日三場演出，累計超過兩千名觀眾。第二號作品《薩克歷險記》，於2023年八月受邀於【華山表演藝術節】擔任壓軸演出團隊，並於2024年七月受邀擔任【宜蘭國際童玩節】國際級專業亮點團隊，演出場場爆滿。第三號作品《Do Re Mi 喜咧兜？》，於2024年八月【MUZIKids兒童古典音樂節】首演，隔年於實驗劇場三天連演七場，開賣當日五小時內火速完售，一票難求再創高人氣！第四號作品《表演廳的秘密》，於2025年七月【MUZIKids兒童古典音樂節】演出，成為該音樂節首檔完售節目，開賣即引發熱烈關注。年底加開場次，於一小時內全數售罄，再次展現作品的高人氣與市場號召力。 【演出人員介紹】 法克斯 ♪ 高音薩克斯風｜黃昶翰 泰格 ♪ 中音薩克斯風｜陳柏碩 邦妮 ♪ 次中音薩克斯風｜林孟萱 里歐 ♪ 上低音薩克斯風｜張志宇 編導／陳依孝 陳依孝是一位擁有超過20年劇場編導經驗的專業人士，後轉型為電視電影編劇、戲劇表演老師和歌詞創作者。他在學生時代參與樂團演出，培養對音樂的熱愛。陳依孝擅長將音樂與戲劇表演完美結合，在2006年的《薔薇谷》和2009年的《愛情里程》中擔任編導，並帶來引人入勝的演出，引起轟動。現為華納版權的詞作者和自由編劇。擁有豐富的劇本編劇和戲劇製作經驗，包括參與公視人生劇展、客家電視台電視電影等多部作品，也曾製作多部原創歌舞劇和舞臺劇，展現多樣化的才華。 【製作團隊】 監製｜陳冠文 編導｜陳依孝 演員｜黃昶翰、陳柏碩、林孟萱、張志宇 技術統籌｜怪室製作設計 舞台設計｜山峸製作設計 燈光設計｜蘇耕立 視覺設計｜森月創意 Verona 動畫設計｜陳靖雲 服裝設計｜狂人工作室－鍾沐真 郭孟凡 製作人｜陳雯真 製作統籌｜蕭藝萱 行銷執行｜蕭郁瀞 品牌公關｜劉鎔慈 票務｜陳元瑜 【 演出及合作單位 】 主辦單位｜ MIT米特薩克斯風重奏團 演出單位｜ 米特動物樂園 贊助單位｜ 國藝會、臺北市政府文化局、森月創意、myFirst、Yamaha 台灣山葉音樂 品牌合作｜ 親子天下、京站時尚廣場 Qsquare、誠品人、中友百貨公司、NOKE 忠泰樂生活 宣傳協力｜ 凱基銀行、陸府生活美學教育基金會、55688 台灣大車隊、好樣本事股份有限公司、Muzikids、布布童鞋、DollBao 逗寶質感媽媽生活解方 特別感謝｜ 台新銀行文化藝術基金會、臺中福華大飯店 公益支持｜ 財團法人臺中市私立嘉磐慈善基金會、早產兒基金會、教育部樂器銀行",
           "★開放時間：演出前30分鐘開放觀眾進場。 ★ 演出全長：演出長度約60分鐘，無中場休息。 ★ 本節目約 70% 內容將以台語演出。 ★ 到場注意事項： ◎ 本節目不分年齡，均為一人一票、 對號入場。 ◎ 本節目適合2歲以上，親子共賞。 ◎演出結束後將舉辦動物拍照見面會，名額有限，詳細資訊請鎖定米特動物樂園粉絲專頁。 ◎演出進行中非主辦單位人員請勿拍照、錄音、錄影。 ◎遲到觀眾與中途離席者，須配合館方規定入場，造成不便敬請見諒。 ◎演出同步攝／錄影，購票欣賞演出即代表您同意個人肖像權可供主辦單位公開使用。 ◎更多節目資訊及優惠，請鎖定米特動物樂園粉絲專頁： https://lihi2.com/Qci3r 、 https://lihi2.com/5kSdq ◎主辦單位保留所有活動異動權與解釋權。 ◎購票前請詳閱注意事項，購票欣賞演出視為同意所有活動注意事項。"
         ],
-        "checked_at": "2026-12-11T18:59:23+08:00",
-        "snapshot_sha256": "600cfd369bb967faabfc7c5abaf7a7d22ee4c7c90bcc240dcce8d81ccc25117e",
-        "api_checked_at": "2026-12-11T18:55:24+08:00",
-        "api_snapshot_sha256": "1ccbaba57b4f9b2e8dd43737cbb179294e9e37307b32768d09664f7063ec828b",
+        "checked_at": "2026-12-15T23:51:49+08:00",
+        "snapshot_sha256": "d2f571fe4186765d577ee12c6c8e50c9f244cfdd1a2f0ca75134eff599aa5296",
+        "api_checked_at": "2026-12-15T23:46:46+08:00",
+        "api_snapshot_sha256": "e5d2ed0a736ed709b8686042f5c33d9758ec985eb5c85a44bbf1edbae6acf694",
         "opentix_sessions": [
           {
             "start_time": "2027-01-09T19:00:00+08:00",
@@ -2163,6 +1679,827 @@
               "origin": "eventNoteContent",
               "group_id": "2084531859654037505",
               "quote": "本節目約 70% 內容將以台語演出"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2127313558679945217",
+      "source_hash": "f259678f1afea0981862df23adfc6d53b05cc9f3d7102102dba27f1225582a94",
+      "activity": {
+        "id": "opentix_2127313558679945217",
+        "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+        "description": "🏆 改編自彭素華得獎小說《奶奶們的比基尼》 SML樂劇創製攜手五口創意 打造一趟深刻動人、溫暖你我的自性之旅 【節目介紹】 人人稱讚的模範阿媽陳素英，辛苦持家一輩子，卻從來不曾為自己的人生做過選擇... 一個生命的轉折，讓她這次決定翹家追尋自我！ 「我要完成屬於自己的願望。」 恐懼、愛與自由，是什麼轉動了第二人生？ 一趟公路旅行，意外揭露孫子的秘密、阿媽的心酸， 乖乖牌祖孫的有理取鬧，跨世代的真心話大冒險，出發！ 【關於本次 Showcase 】 在《阿媽的比基尼》正式首演之前，我們想先把阿媽的故事唱給你聽✨ 本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 演出長度約 70 分鐘，無中場休息。 ☆榮耀基金會第一屆「讀劇匯」音樂劇創投平台獲啟動資金作品☆ ☆115年「文化部推動表演藝術青少年節目開發計畫」入選☆ ☆116年「城市舞台駐館團隊」☆ 【製作團隊 】 主辦單位｜臺北市藝文推廣處、五口創意有限公司 協辦單位｜樂劇創製股份有限公司 原著｜彭素華《奶奶們的比基尼》 製作人｜孫明恩 導演｜張仰瑄 編劇｜蕭譯瑋 音樂執導暨作曲｜雷昇 作曲｜施怡安 作詞｜陳星佑、林孟寰 台文劇本暨歌詞翻譯｜黃郁盛 編曲｜卓士堯 台語指導｜黃郁盛 歌唱指導｜謝淳雅 演員｜楊麗音、張世珮、賴玟君（亮亮）、紀成澔、林雨宣、賴澔哲、姜淑惠、王國讚、何海翔、林琦恩 舞台監督｜黃詠芝 舞台設計｜陳慧 燈光設計｜丁浩祖 音場設計暨現場混音｜蔡鴻霖 影像設計｜羅士翔 妝髮造型｜朱璐 導演助理｜吳孟珊 排練助理｜林沄靚 創作助理｜黃萱軒 製作經理｜謝芳茵 執行製作｜郭宇馨 演員經紀｜林雨宣、楊麗音—黃艾瑞、張婕庭；紀成澔—陳韋君、鍾玟靈 行銷統籌｜施淳耀 媒體公關｜陳宣伃 社群行銷｜簡明柔、孫元敏 前台經理｜孫元敏 視覺設計｜陳宇萱\n\n◎本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 ◎國、台語演出；華語字幕。 ◎演出全長70分鐘；無中場休息。 ◎除前台大廳外，場內不得飲食、飲水；演出中除謝幕以外，不得攝影、錄影及錄音。 ◎為尊重觀眾權益，遲到觀眾須依照前台工作人員指示進場。",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-02-14T14:30:00+08:00",
+        "end_time": "2027-02-14T15:40:00+08:00",
+        "venue": "臺北市藝文推廣處城市舞台",
+        "address": "臺北市松山區八德路三段25號",
+        "organizer": "五口創意有限公司",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2127310693560922113",
+        "registration_url": "",
+        "price_info": "票面價格：0元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": true
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2127313558679945217",
+          "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+          "description": "🏆 改編自彭素華得獎小說《奶奶們的比基尼》 SML樂劇創製攜手五口創意 打造一趟深刻動人、溫暖你我的自性之旅 【節目介紹】 人人稱讚的模範阿媽陳素英，辛苦持家一輩子，卻從來不曾為自己的人生做過選擇... 一個生命的轉折，讓她這次決定翹家追尋自我！ 「我要完成屬於自己的願望。」 恐懼、愛與自由，是什麼轉動了第二人生？ 一趟公路旅行，意外揭露孫子的秘密、阿媽的心酸， 乖乖牌祖孫的有理取鬧，跨世代的真心話大冒險，出發！ 【關於本次 Showcase 】 在《阿媽的比基尼》正式首演之前，我們想先把阿媽的故事唱給你聽✨ 本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 演出長度約 70 分鐘，無中場休息。 ☆榮耀基金會第一屆「讀劇匯」音樂劇創投平台獲啟動資金作品☆ ☆115年「文化部推動表演藝術青少年節目開發計畫」入選☆ ☆116年「城市舞台駐館團隊」☆ 【製作團隊 】 主辦單位｜臺北市藝文推廣處、五口創意有限公司 協辦單位｜樂劇創製股份有限公司 原著｜彭素華《奶奶們的比基尼》 製作人｜孫明恩 導演｜張仰瑄 編劇｜蕭譯瑋 音樂執導暨作曲｜雷昇 作曲｜施怡安 作詞｜陳星佑、林孟寰 台文劇本暨歌詞翻譯｜黃郁盛 編曲｜卓士堯 台語指導｜黃郁盛 歌唱指導｜謝淳雅 演員｜楊麗音、張世珮、賴玟君（亮亮）、紀成澔、林雨宣、賴澔哲、姜淑惠、王國讚、何海翔、林琦恩 舞台監督｜黃詠芝 舞台設計｜陳慧 燈光設計｜丁浩祖 音場設計暨現場混音｜蔡鴻霖 影像設計｜羅士翔 妝髮造型｜朱璐 導演助理｜吳孟珊 排練助理｜林沄靚 創作助理｜黃萱軒 製作經理｜謝芳茵 執行製作｜郭宇馨 演員經紀｜林雨宣、楊麗音—黃艾瑞、張婕庭；紀成澔—陳韋君、鍾玟靈 行銷統籌｜施淳耀 媒體公關｜陳宣伃 社群行銷｜簡明柔、孫元敏 前台經理｜孫元敏 視覺設計｜陳宇萱\n\n◎本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 ◎國、台語演出；華語字幕。 ◎演出全長70分鐘；無中場休息。 ◎除前台大廳外，場內不得飲食、飲水；演出中除謝幕以外，不得攝影、錄影及錄音。 ◎為尊重觀眾權益，遲到觀眾須依照前台工作人員指示進場。",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-02-14T14:30:00+08:00",
+          "end_time": "2027-02-14T15:40:00+08:00",
+          "venue": "臺北市藝文推廣處城市舞台",
+          "address": "臺北市松山區八德路三段25號",
+          "organizer": "五口創意有限公司",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2127310693560922113",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：0元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": true,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2127310693560922113",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "國、台語演出",
+          "opentix_session_id": "2127313558679945217",
+          "confirmed_fields": {
+            "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+            "start_time": "2027-02-14T14:30:00+08:00",
+            "end_time": "2027-02-14T15:40:00+08:00",
+            "venue": "臺北市藝文推廣處城市舞台",
+            "city": "臺北市",
+            "organizer": "五口創意有限公司",
+            "price_info": "票面價格：0元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": true
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2127310693560922113",
+        "title": "音樂劇《阿媽的比基尼》SHOWCASE",
+        "required_text": [
+          "音樂劇《阿媽的比基尼》SHOWCASE",
+          "臺北市藝文推廣處城市舞台",
+          "國、台語演出",
+          "🏆 改編自彭素華得獎小說《奶奶們的比基尼》 SML樂劇創製攜手五口創意 打造一趟深刻動人、溫暖你我的自性之旅 【節目介紹】 人人稱讚的模範阿媽陳素英，辛苦持家一輩子，卻從來不曾為自己的人生做過選擇... 一個生命的轉折，讓她這次決定翹家追尋自我！ 「我要完成屬於自己的願望。」 恐懼、愛與自由，是什麼轉動了第二人生？ 一趟公路旅行，意外揭露孫子的秘密、阿媽的心酸， 乖乖牌祖孫的有理取鬧，跨世代的真心話大冒險，出發！ 【關於本次 Showcase 】 在《阿媽的比基尼》正式首演之前，我們想先把阿媽的故事唱給你聽✨ 本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 演出長度約 70 分鐘，無中場休息。 ☆榮耀基金會第一屆「讀劇匯」音樂劇創投平台獲啟動資金作品☆ ☆115年「文化部推動表演藝術青少年節目開發計畫」入選☆ ☆116年「城市舞台駐館團隊」☆ 【製作團隊 】 主辦單位｜臺北市藝文推廣處、五口創意有限公司 協辦單位｜樂劇創製股份有限公司 原著｜彭素華《奶奶們的比基尼》 製作人｜孫明恩 導演｜張仰瑄 編劇｜蕭譯瑋 音樂執導暨作曲｜雷昇 作曲｜施怡安 作詞｜陳星佑、林孟寰 台文劇本暨歌詞翻譯｜黃郁盛 編曲｜卓士堯 台語指導｜黃郁盛 歌唱指導｜謝淳雅 演員｜楊麗音、張世珮、賴玟君（亮亮）、紀成澔、林雨宣、賴澔哲、姜淑惠、王國讚、何海翔、林琦恩 舞台監督｜黃詠芝 舞台設計｜陳慧 燈光設計｜丁浩祖 音場設計暨現場混音｜蔡鴻霖 影像設計｜羅士翔 妝髮造型｜朱璐 導演助理｜吳孟珊 排練助理｜林沄靚 創作助理｜黃萱軒 製作經理｜謝芳茵 執行製作｜郭宇馨 演員經紀｜林雨宣、楊麗音—黃艾瑞、張婕庭；紀成澔—陳韋君、鍾玟靈 行銷統籌｜施淳耀 媒體公關｜陳宣伃 社群行銷｜簡明柔、孫元敏 前台經理｜孫元敏 視覺設計｜陳宇萱",
+          "◎本場為作品的階段性呈現，將以簡約的表演形式演出劇中精選曲目。 ◎國、台語演出；華語字幕。 ◎演出全長70分鐘；無中場休息。 ◎除前台大廳外，場內不得飲食、飲水；演出中除謝幕以外，不得攝影、錄影及錄音。 ◎為尊重觀眾權益，遲到觀眾須依照前台工作人員指示進場。"
+        ],
+        "checked_at": "2026-12-15T23:51:56+08:00",
+        "snapshot_sha256": "e63ab48585ea3f482f03fac699ee1ca12939d9ec0b6e300c2c8c67035228f142",
+        "api_checked_at": "2026-12-15T23:51:55+08:00",
+        "api_snapshot_sha256": "aa039cdb0fae9694a926ccca0bdf337079268d895144375947325a3ad398fb70",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-02-14T14:30:00+08:00",
+            "end_time": "2027-02-14T15:40:00+08:00",
+            "venue": "臺北市藝文推廣處城市舞台",
+            "city": "臺北市",
+            "address": "臺北市松山區八德路三段25號",
+            "organizer": [
+              "五口創意有限公司"
+            ],
+            "price_info": [
+              0
+            ],
+            "is_free": true,
+            "platform_session_status": 0,
+            "session_name": "",
+            "session_id": "2127313558679945217",
+            "change_notification": "<p><br></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2127312922912423937",
+              "quote": "國、台語演出"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2130860654041079809",
+      "source_hash": "f7c254c4d1fafab425b73f1d2709565352bdc4d8b46f3598190155975a3dc400",
+      "activity": {
+        "id": "opentix_2130860654041079809",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "description": "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-05-29T19:30:00+08:00",
+        "end_time": "2027-05-29T21:50:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2130847188285046784",
+        "registration_url": "",
+        "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2130860654041079809",
+          "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "description": "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-05-29T19:30:00+08:00",
+          "end_time": "2027-05-29T21:50:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2130847188285046784",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2130847188285046784",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語",
+          "opentix_session_id": "2130860654041079809",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+            "start_time": "2027-05-29T19:30:00+08:00",
+            "end_time": "2027-05-29T21:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+            "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2130847188285046784",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語",
+          "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利",
+          "◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌"
+        ],
+        "checked_at": "2026-12-15T23:52:04+08:00",
+        "snapshot_sha256": "d16c809e13a90fdb9e561d866f690d881993d54af2f5855d0383c39e3a1d6601",
+        "api_checked_at": "2026-12-15T23:52:01+08:00",
+        "api_snapshot_sha256": "311ba51a1781af1e99c611b7d2c12fb7f68b5f85e618193d2743d2d2f73d4072",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-05-29T19:30:00+08:00",
+            "end_time": "2027-05-29T21:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "國立傳統藝術中心(臺灣戲曲中心)"
+            ],
+            "price_info": [
+              400,
+              600,
+              900,
+              1200,
+              1800,
+              2200,
+              2600,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "",
+            "session_id": "2130860654041079809",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2130847644407173121",
+              "quote": "演出語言：臺灣台語"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2130860833885204481",
+      "source_hash": "7403a66576c0fa8dddb3610f14b9ed71e18507a0b3b82af12a1111dd296b0296",
+      "activity": {
+        "id": "opentix_2130860833885204481",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "description": "本場公告：◎本場次同步錄影\n\n陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-05-28T19:30:00+08:00",
+        "end_time": "2027-05-28T21:50:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2130847188285046784",
+        "registration_url": "",
+        "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2130860833885204481",
+          "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "description": "本場公告：◎本場次同步錄影\n\n陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-05-28T19:30:00+08:00",
+          "end_time": "2027-05-28T21:50:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2130847188285046784",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2130847188285046784",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語",
+          "opentix_session_id": "2130860833885204481",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+            "start_time": "2027-05-28T19:30:00+08:00",
+            "end_time": "2027-05-28T21:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+            "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2130847188285046784",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語",
+          "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利",
+          "◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌"
+        ],
+        "checked_at": "2026-12-15T23:52:04+08:00",
+        "snapshot_sha256": "d16c809e13a90fdb9e561d866f690d881993d54af2f5855d0383c39e3a1d6601",
+        "api_checked_at": "2026-12-15T23:52:01+08:00",
+        "api_snapshot_sha256": "311ba51a1781af1e99c611b7d2c12fb7f68b5f85e618193d2743d2d2f73d4072",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-05-28T19:30:00+08:00",
+            "end_time": "2027-05-28T21:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "國立傳統藝術中心(臺灣戲曲中心)"
+            ],
+            "price_info": [
+              400,
+              600,
+              900,
+              1200,
+              1800,
+              2200,
+              2600,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "◎本場次同步錄影",
+            "session_id": "2130860833885204481",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2130847644407173121",
+              "quote": "演出語言：臺灣台語"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2130862278424473601",
+      "source_hash": "eeec4c392b477ee8cc8d81c1156debaa5f1da526643c07f2a543080dbe9b6701",
+      "activity": {
+        "id": "opentix_2130862278424473601",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "description": "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-05-29T14:30:00+08:00",
+        "end_time": "2027-05-29T16:50:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2130847188285046784",
+        "registration_url": "",
+        "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2130862278424473601",
+          "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "description": "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-05-29T14:30:00+08:00",
+          "end_time": "2027-05-29T16:50:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2130847188285046784",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2130847188285046784",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語",
+          "opentix_session_id": "2130862278424473601",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+            "start_time": "2027-05-29T14:30:00+08:00",
+            "end_time": "2027-05-29T16:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+            "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2130847188285046784",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語",
+          "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利",
+          "◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌"
+        ],
+        "checked_at": "2026-12-15T23:52:04+08:00",
+        "snapshot_sha256": "d16c809e13a90fdb9e561d866f690d881993d54af2f5855d0383c39e3a1d6601",
+        "api_checked_at": "2026-12-15T23:52:01+08:00",
+        "api_snapshot_sha256": "311ba51a1781af1e99c611b7d2c12fb7f68b5f85e618193d2743d2d2f73d4072",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-05-29T14:30:00+08:00",
+            "end_time": "2027-05-29T16:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "國立傳統藝術中心(臺灣戲曲中心)"
+            ],
+            "price_info": [
+              400,
+              600,
+              900,
+              1200,
+              1800,
+              2200,
+              2600,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "",
+            "session_id": "2130862278424473601",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2130847644407173121",
+              "quote": "演出語言：臺灣台語"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2130862538512506881",
+      "source_hash": "9ac7da942ceeb812093c411c2375a2672a36fbc7b66d95b5ef9621b83ccf1432",
+      "activity": {
+        "id": "opentix_2130862538512506881",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "description": "本場公告：◎本場次同步錄影\n\n陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-05-30T14:30:00+08:00",
+        "end_time": "2027-05-30T16:50:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2130847188285046784",
+        "registration_url": "",
+        "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2130862538512506881",
+          "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "description": "本場公告：◎本場次同步錄影\n\n陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利\n\n◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-05-30T14:30:00+08:00",
+          "end_time": "2027-05-30T16:50:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2130847188285046784",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2130847188285046784",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語",
+          "opentix_session_id": "2130862538512506881",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+            "start_time": "2027-05-30T14:30:00+08:00",
+            "end_time": "2027-05-30T16:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "國立傳統藝術中心(臺灣戲曲中心)",
+            "price_info": "票面價格：400、600、900、1200、1800、2200、2600、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2130847188285046784",
+        "title": "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：毛斷計畫《社頭蕭查某》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語",
+          "陳思宏「彰化三部曲」小說《社頭三姊妹》破天荒改編歌仔戲，重新命名為《社頭蕭查某》，揉合荒誕、魔幻、黑色幽默，穿過織襪產業、宮廟信仰，窺探性別慾望與地方政治，將當代最具生命力的社會百態，搬上戲曲舞台。 毛斷計畫傾力推出跨界製作及演出陣容，編導由傳藝金曲獎最佳年度作品編劇蔡逸璇，聯手第37屆傳藝金曲獎最佳導演、兩度最佳編劇得主葉志偉。演員有傳藝金曲獎最佳演員古翊汎、明華園天字戲劇團「小天王」吳奕萱，以及生旦雙門 抱的簡嘉豪、林佩儀，實力派演員廖玉琪、詹佳穎、黃偲璇，及青年演員鄭力榮、吳承恩首度操偶演出。並特邀金鐘獎入圍、資深劇場演員余品潔，金曲獎最佳作曲人、台北電影獎最佳新演員余佩真跨界，擔任重要靈魂角色。 當歌仔戲進入現代劇場場域，《社頭蕭查某》企圖以全新的舞台風景，回應本屆藝術節「摩登。再現現代」的提問：如果戲曲現代化未曾中斷，今日的歌仔戲會是什麼模樣？身為今日的傳統、過去的流行，歌仔戲百年來不斷創造、進化，走出生存之道。獻給每個如同歌仔戲，不論留下或離開，始終與故鄉牽連，在家庭、社會與命運牽動下，奮力尋找自我的人們。 演出團隊｜毛斷計畫 「毛斷」（moo-tn̄g）即modern之臺語發音，不同於華語譯為「摩登」，「毛斷」出自臺灣日本時代，因政府力行西化，引進現代社會基礎，臺灣女性也出現西化穿著，誕生了新名詞「毛斷女孩」（modern girl），又稱為「新女性」。新女性樂於接受新文化，主動參加藝文活動、社會運動，也與「毛斷」的漢字意象呼應，象徵剪去長髮，跳脫傳統價值，萌發自我意識。 因應當代藝術工作型態，毛斷計畫將結合各領域的獨立藝術工作者，成為製作平台，製作節目與演出。藝術總監蔡逸璇從事編劇工作多年，打造毛斷計畫並跨足製作與行政。以其兼有現代戲劇的學養、與傳統戲曲的經驗，期望以臺灣戲劇為主體，創作具有當代性的戲曲作品，及跨領域的共創作品。 主要人員 藝術總監暨編劇｜蔡逸璇 北藝大戲劇碩士，現為獨立編劇、臺師大兼任講師、毛斷計畫藝術總監。以台語、華語雙軌創作，關注女性處境、性別結構與在地主體性，擅以當代視角轉譯傳統戲劇。編劇作品《文武天香》獲傳藝金曲獎最佳年度作品、《棄老山傳奇》獲傳藝金曲獎評審團獎，共同編劇作品《國姓之鬼》獲台新藝術獎表演藝術獎，並多次入圍傳藝金曲獎最佳編劇。 導演｜葉志偉 雲林北港人，北藝大劇場藝術研究所導演碩士，再現劇團共同創辦人。跨足劇場、影視及戲劇教育，創作涵蓋非典型空間、身體物件實驗與民俗文化。作品四度獲台新藝術獎提名，2026年以《英雄製造》獲傳藝金曲獎最佳導演、最佳編劇，該劇並獲最佳年度作品；《豆花公劇場版》亦獲傳藝金曲獎最佳編劇。 編腔/音樂設計 ｜陳歆翰 x 柯鈞元 • 陳歆翰為彰化員林人。當代劇場歌仔戲音樂工作者，現任國立臺灣戲曲學院歌仔戲學系兼任助理教授，並為中央廣播電台《臺灣文武爿》節目主持人。研究專長為歌仔戲腔調與戲曲音樂結構，長期投入戲曲音樂創作與聲音設計，曾多次獲得傳藝金曲獎肯定，致力於拓展歌仔戲音樂在當代舞台中的可能性。 • 柯鈞元為音樂工作者暨劇場音樂設計，活躍於劇場與戲曲音樂創作領域。曾與阮劇團合作《皇都電姬》《十殿》《釣蝦場的十日談》《鬼地方》《聽說他家》等作品，並參與台北海鷗劇場《國姓之鬼》，入圍第35屆傳藝金曲獎最佳音樂設計；亦參與第34屆傳藝金曲獎音樂設計及巴黎文化奧運台灣館傳統戲曲節目音樂設計。 原著小說｜陳思宏《社頭三姊妹》 原著授權｜鏡文學 戲劇顧問｜張啟豐 藝術總監暨編劇｜蔡逸璇 導演｜葉志偉 編腔 ∕ 音樂設計｜陳歆翰、柯鈞元 舞台設計｜吳紫莖 燈光設計｜高至謙 服裝設計｜趙天誠 戲偶設計｜ 孫立之 偶戲指導 ｜ 周浚鵬 製作人｜詹哈利 主要演員｜ 古翊汎、余品潔、余佩真、吳奕萱、吳承恩、林佩儀、黃偲璇、詹佳穎、廖玉琪、鄭力榮、簡嘉豪 （依姓名筆劃序） 演出單位：毛斷計畫 主辦單位：國立傳統藝術中心 * 主辦單位保有節目異動的權利",
+          "◎演出全長：約140分(含中場休息20分鐘) ◎演出語言：臺灣台語 ◎字幕語言：中、英文字幕 ◎演出內容注意事項：演出部分內容含成人議題，購票前請自行斟酌"
+        ],
+        "checked_at": "2026-12-15T23:52:04+08:00",
+        "snapshot_sha256": "d16c809e13a90fdb9e561d866f690d881993d54af2f5855d0383c39e3a1d6601",
+        "api_checked_at": "2026-12-15T23:52:01+08:00",
+        "api_snapshot_sha256": "311ba51a1781af1e99c611b7d2c12fb7f68b5f85e618193d2743d2d2f73d4072",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-05-30T14:30:00+08:00",
+            "end_time": "2027-05-30T16:50:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "國立傳統藝術中心(臺灣戲曲中心)"
+            ],
+            "price_info": [
+              400,
+              600,
+              900,
+              1200,
+              1800,
+              2200,
+              2600,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "◎本場次同步錄影",
+            "session_id": "2130862538512506881",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2130847644407173121",
+              "quote": "演出語言：臺灣台語"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2131240303263395841",
+      "source_hash": "cd40ea66bc2930dc8ebfa7bb5e3fdb9c44ea981d2d950e9e044600889400b738",
+      "activity": {
+        "id": "opentix_2131240303263395841",
+        "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+        "description": "本場公告：演出同步錄影\n\n她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。\n\n開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-06-12T14:30:00+08:00",
+        "end_time": "2027-06-12T16:30:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "烏貓戲出",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2131239593257529345",
+        "registration_url": "",
+        "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2131240303263395841",
+          "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+          "description": "本場公告：演出同步錄影\n\n她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。\n\n開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-06-12T14:30:00+08:00",
+          "end_time": "2027-06-12T16:30:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "烏貓戲出",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2131239593257529345",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2131239593257529345",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語為主，含華語",
+          "opentix_session_id": "2131240303263395841",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+            "start_time": "2027-06-12T14:30:00+08:00",
+            "end_time": "2027-06-12T16:30:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "烏貓戲出",
+            "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2131239593257529345",
+        "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語為主，含華語",
+          "她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。",
+          "開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。"
+        ],
+        "checked_at": "2026-12-15T23:52:29+08:00",
+        "snapshot_sha256": "99e7f9a12863286a98dfeaf78f7f6c6cbcbcfc4950570eb40583d24877a84009",
+        "api_checked_at": "2026-12-15T23:52:26+08:00",
+        "api_snapshot_sha256": "bbc3c49aee2b16e98188c36632f35fe007656ac089084d946303bce925417bd4",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-06-12T14:30:00+08:00",
+            "end_time": "2027-06-12T16:30:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "烏貓戲出"
+            ],
+            "price_info": [
+              400,
+              800,
+              1000,
+              1200,
+              1500,
+              1800,
+              2200,
+              2500,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "演出同步錄影",
+            "session_id": "2131240303263395841",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2131239996836425729",
+              "quote": "演出語言：臺灣台語為主，含華語"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "activity_id": "opentix_2131275328013021185",
+      "source_hash": "bdf0bfa5ce66290a07f8a83a0a901dced4176370aaf0087cbedabcc42ac7c750",
+      "activity": {
+        "id": "opentix_2131275328013021185",
+        "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+        "description": "本場公告：演出同步錄影\n\n她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。\n\n開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。",
+        "city": "臺北市",
+        "district": "",
+        "category": "台語表演",
+        "start_time": "2027-06-13T14:30:00+08:00",
+        "end_time": "2027-06-13T16:30:00+08:00",
+        "venue": "臺灣戲曲中心大表演廳",
+        "address": "臺北市士林區文林路751號",
+        "organizer": "烏貓戲出",
+        "source_platform": "OPENTIX 兩廳院",
+        "source_url": "https://www.opentix.life/event/2131239593257529345",
+        "registration_url": "",
+        "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+        "is_free": false
+      },
+      "row": {
+        "activity": {
+          "id": "opentix_2131275328013021185",
+          "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+          "description": "本場公告：演出同步錄影\n\n她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。\n\n開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。",
+          "city": "臺北市",
+          "district": "",
+          "category": "台語表演",
+          "start_time": "2027-06-13T14:30:00+08:00",
+          "end_time": "2027-06-13T16:30:00+08:00",
+          "venue": "臺灣戲曲中心大表演廳",
+          "address": "臺北市士林區文林路751號",
+          "organizer": "烏貓戲出",
+          "source_platform": "OPENTIX 兩廳院",
+          "source_url": "https://www.opentix.life/event/2131239593257529345",
+          "registration_url": "",
+          "cover_image": "",
+          "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+          "is_free": false,
+          "tags": [
+            "台語",
+            "官方資料自動核實"
+          ],
+          "raw_metadata": {}
+        },
+        "verification": {
+          "status": "verified",
+          "source_id": "auto_op_2131239593257529345",
+          "mode": "official_rules_v1",
+          "method": "官方活動頁與場次 API 重新核對；明列語言、日期、場地、主辦、票價及狀態。",
+          "language_evidence": "演出語言：臺灣台語為主，含華語",
+          "opentix_session_id": "2131275328013021185",
+          "confirmed_fields": {
+            "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+            "start_time": "2027-06-13T14:30:00+08:00",
+            "end_time": "2027-06-13T16:30:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "organizer": "烏貓戲出",
+            "price_info": "票面價格：400、800、1000、1200、1500、1800、2200、2500、3000元；折扣、贊助票與購票條件依官方頁面",
+            "is_free": false
+          }
+        }
+      },
+      "source": {
+        "url": "https://www.opentix.life/event/2131239593257529345",
+        "title": "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+        "required_text": [
+          "2027臺灣戲曲藝術節：烏貓戲出《霞咪FLASH》",
+          "臺灣戲曲中心大表演廳",
+          "演出語言：臺灣台語為主，含華語",
+          "她把青春獻給藝霞，把自己嫁給舞台 十四歲那年，出身歌仔戲班的少女阿桂，被藝霞歌舞劇團華麗的舞台、摩登的歌舞，以及王月霞自由奔放的西班牙舞姿深深吸引。從此，穿上一身閃閃發亮的舞衣，成為她心中最美麗的夢想。 從幕後打雜的「媳婦仔」，到萬眾矚目的藝霞明星「小咪」，她唱著不同語言的歌曲，穿梭於古今中外的角色，在歌舞與戲曲之間展現百變風采。伴隨藝霞風靡臺灣、揚名海外，她迎來人生最璀璨的青春歲月，也在愛情與婚姻的抉擇中，選擇將自己嫁給舞台。 然而，當藝霞的繁華落幕，曾經站在舞台中央的小咪，該往何處尋找下一道光？ 《霞咪 FLASH》由人間國寶小咪（陳鳳桂）親自領銜主演，曾慧誠執導、施如芳編劇。以FLASH般流動的光影與劇場時空，重返藝霞歌舞劇團的璀璨歲月，循著小咪的生命軌跡，展開一段關於青春、夢想、失落與重生的舞台故事。 華麗的大型歌舞、耳熟能詳的時代金曲、異國舞蹈與傳統戲曲交相輝映，在中西音樂交織的旋律中，再現藝霞獨樹一幟的表演美學。從摩登歌舞到傳統戲曲，從藝霞明星到人間國寶，跨越半世紀的舞台風華，演繹一位表演者對藝術的執著與深情。 只要小咪還站在舞台上，藝霞就不曾真正消失...... 製作團隊 製作人｜王金櫻 特邀演出｜古名伸 編劇｜施如芳 導演｜曾慧誠 音樂設計｜柯銘峰、周意紋 戲劇顧問｜顏綠芬 製作統籌｜陳衿懷 舞台設計｜舒應雄 燈光設計｜何定宗 服裝設計｜林詩昌 編舞｜張雅婷 執行製作｜林芸丞 舞監｜王妙菱 演員暨角色介紹 領銜主演｜小咪（陳鳳桂） 以自身生命經驗貫穿全劇的表演者。人間國寶陳鳳桂以藝霞歌舞劇團的表演經歷與長年歌仔戲實踐為創作核心，在本劇中穿梭於舞台、記憶與想像，回望從少女阿桂、藝霞台柱到歌仔戲名伶的生命旅程。 特邀演出｜古名伸 飾演藝霞歌舞劇團藝術總監「王月霞」，以獨具一格的舞蹈語彙與舞台美學，形塑藝霞華麗而鮮明的藝術風格。她不僅是啟發少女阿桂舞台夢想的重要人物，更是引領小咪從幕後走向幕前、開啟明星之路的關鍵推手。 主演｜王金櫻 飾演小咪的外婆「咪嬤」，疼惜孫女，也深知戲班女子的生命處境。以跨世代的歌仔戲表演經驗，呈現戲班家族的情感與傳承，是小咪生命中重要的情感依歸。 主演｜高銘謙 飾演藝霞歌舞劇團創辦人王振玉，劇團成員尊稱他為「 Taisho 」（日語「大將、首領」之意）。性格豪爽、頗具威嚴，兼具藝術理想與經營魄力，是帶領藝霞開創歌舞劇舞台的重要人物，在劇中亦擔任說書人。 主演｜米雪 飾演藝霞歌舞劇團團長「歐巴將」，亦為創辦人王振玉的妻子。與丈夫共同投入劇團經營，攜手實踐歌舞劇的藝術理想，是支撐藝霞發展的重要幕後力量。 主演｜吳安琪 飾演小咪的母親「真媽」，深知戲班生活的艱辛，期盼女兒習得一技之長，擁有安穩的人生。在母愛、現實與女兒的舞台夢想之間，呈現傳統戲班女性的生命處境與情感掙扎。 主演｜張閔鈞 飾演小咪的父親「明爸」，以歌仔戲及走唱維持家庭生計，自幼帶著阿桂走唱。既看見女兒的表演天分，也面臨戲班經營與家庭生計的現實壓力。 主演｜黃偲璇 飾演青年時期的「小咪」，呈現她從幕後學徒蛻變為藝霞當家明星的璀璨歲月，以及面對愛情、婚姻與表演生命時的抉擇，展現一位女性將青春與熱情奉獻給舞台的生命姿態。 主演｜羅粲鈞 飾演少女時期的「小小咪」，重現阿桂從戲班走唱、家庭責任到進入藝霞擔任「媳婦仔」的成長歷程，展現她對登台表演的渴望與執著。 春玉｜鄭紫雲 藝霞的忠實戲迷，透過觀眾的視角，見證藝霞的輝煌與落幕，映照一個歌舞劇時代的集體記憶。 蘭妹｜朱亮晞 小咪的妹妹，在藝霞謝幕後，與家人共同關心小咪的生活與未來，呈現舞台光環之外的家庭情感。 舞台精靈與霞女群像｜鄭紫雲、郭員瑜、王寓仟、林祉凌、朱亮晞、鄭詩柔、黃柔薰、陳冠穎及專業舞者等 共同擔綱舞台精靈、霞女、兄弟人、主持人及其他劇中人物，透過歌唱、舞蹈、戲劇及多重角色轉換，穿梭於現實、記憶與想像之間，串聯小咪不同階段的生命歷程，重現藝霞歌舞劇團華麗多姿的舞台風采。 演出團隊｜烏貓戲出 秉持「活現聲命，戲出精彩」的精神，以傳統歌仔戲的唱念做打與人文底蘊為根基，結合當代劇場的敘事及美學語彙，重視前輩藝師生命經驗與表演智慧的保存、轉譯及傳承。",
+          "開放時間：待確認 演出全長：約 120 分鐘（實際長度及中場安排待確認） 演出語言：臺灣台語為主，含華語 字幕語言：中文字幕 演前導聆：有（時間待確認） 演後座談：有 到場注意事項：建議 7 歲以上觀賞；兩場皆錄影。"
+        ],
+        "checked_at": "2026-12-15T23:52:29+08:00",
+        "snapshot_sha256": "99e7f9a12863286a98dfeaf78f7f6c6cbcbcfc4950570eb40583d24877a84009",
+        "api_checked_at": "2026-12-15T23:52:26+08:00",
+        "api_snapshot_sha256": "bbc3c49aee2b16e98188c36632f35fe007656ac089084d946303bce925417bd4",
+        "opentix_sessions": [
+          {
+            "start_time": "2027-06-13T14:30:00+08:00",
+            "end_time": "2027-06-13T16:30:00+08:00",
+            "venue": "臺灣戲曲中心大表演廳",
+            "city": "臺北市",
+            "address": "臺北市士林區文林路751號",
+            "organizer": [
+              "烏貓戲出"
+            ],
+            "price_info": [
+              400,
+              800,
+              1000,
+              1200,
+              1500,
+              1800,
+              2200,
+              2500,
+              3000
+            ],
+            "is_free": false,
+            "platform_session_status": 0,
+            "session_name": "演出同步錄影",
+            "session_id": "2131275328013021185",
+            "change_notification": "<p></p>"
+          }
+        ],
+        "automated_review": {
+          "mode": "official_rules_v1",
+          "language_claims": [
+            {
+              "origin": "eventNoteContent",
+              "group_id": "2131239996836425729",
+              "quote": "演出語言：臺灣台語為主，含華語"
             }
           ]
         }
