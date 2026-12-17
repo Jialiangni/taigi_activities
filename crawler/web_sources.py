@@ -179,6 +179,8 @@ class WebsiteCrawler(Collector):
                         target = 'https://' + target[len('http://'):]
                     if target in scheduled or urlsplit(target).hostname not in allowed or BAD.search(label):
                         continue
+                    if urlsplit(target).path.lower() == '/common/getvisitcount.ashx':
+                        continue
                     if re.search(r'/pageutil/download|/uploaddowndoc|\.(?:pdf|jpg|png|zip|docx?|xlsx?|mp4|css|js)(?:[?&]|$)', target, re.I):
                         continue
                     match = relevant(label, self.keywords)

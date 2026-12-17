@@ -73,16 +73,16 @@ class DistrictTests(unittest.TestCase):
         links,more,_=listing_page(html,u,{'listing_type':'taipei'})
         self.assertEqual(len(links),1);self.assertEqual(len(more),1);self.assertIn('n=one&page=2',more[0][1])
 
-    def test_ntpc_posts_same_area_and_csrf_for_literal_pagechange(self):
+    def test_ntpc_follows_public_pagination_with_same_area(self):
         u='https://www.library.ntpc.gov.tw/multiplehtml/ActvInfo?area=239'
         area='<select name="area"><option value="239" selected>鶯歌區</option></select>'
         page=area+'<form id="form1"><input name="csrfToken" value="ephemeral"><input name="pageSize" value="25"></form><a onclick="pagechange(2)">下一頁</a><a href="/singlehtml/ActvInfo?cntId=1">台語</a>'
-        fake=Fake([page,area+'<form id="form1"></form>','<main>台語故事</main>'])
+        fake=Fake([page,area+'<form id="form1"><input name="page" value="2"></form>','<main>台語故事</main>'])
         spec={'id':'test','listing_type':'new_taipei','area_code':'239','urls':[u],'city':'新北市','district':'鶯歌區'}
         r=LibraryListingCrawler(spec,['台語'],10).collect(fake)
-        self.assertEqual(fake.calls[1][1]['form']['area'],'239')
-        self.assertEqual(fake.calls[1][1]['form']['page'],'2')
-        self.assertEqual(fake.calls[1][1]['form']['csrfToken'],'ephemeral')
+        self.assertEqual(parse_qs(urlsplit(fake.calls[1][0]).query),
+                         {'area':['239'], 'page':['2'], 'isPage':['true']})
+        self.assertEqual(fake.calls[1][1], {})
         self.assertEqual(len(r.candidates),1)
         failed=LibraryListingCrawler(spec,['台語'],10).collect(Fake([CollectionError('http_502')]))
         self.assertEqual(failed.status,'failed')
@@ -96,7 +96,7 @@ class DistrictTests(unittest.TestCase):
 
     def test_government_attachment_query_is_not_parsed_as_html(self):
         base='https://example.org/'
-        fake=Fake(['<a href="uploaddowndoc?file=notice.pdf&amp;flag=doc">活動中心台語公告</a><a href="notice.pdf?x=1">台語公告</a>'])
+        fake=Fake(['<a href="/Common/GetVisitcount.ashx?s=1">活動公告</a><a href="uploaddowndoc?file=notice.pdf&amp;flag=doc">活動中心台語公告</a><a href="notice.pdf?x=1">台語公告</a>'])
         r=WebsiteCrawler({'id':'test','urls':[base]},['台語'],3).collect(fake)
         self.assertEqual(len(fake.calls),1);self.assertEqual(r.candidates,[])
 

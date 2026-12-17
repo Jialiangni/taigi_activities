@@ -234,8 +234,8 @@ class CollectionTests(unittest.TestCase):
 
     def test_registry_covers_every_group_and_no_legacy_activity_fallback(self):
         all_sources = collectors({})
-        self.assertEqual(len(all_sources), 158)
-        for required in ['accupass', 'opentix', 'eraticket', 'li_kang_khiok', 'le_chang', 'gameislearning', 'instagram', 'tpml', 'ntpclib', 'typl', 'tfam', 'gold', 'ty_youth', 'ntl', 'yingge_library', 'taigiloo', 'dadaocheng', '228_national']:
+        self.assertEqual(len(all_sources), 160)
+        for required in ['ntpc_ezlearn', 'moe_mhi', 'accupass', 'opentix', 'eraticket', 'li_kang_khiok', 'le_chang', 'gameislearning', 'instagram', 'tpml', 'ntpclib', 'typl', 'tfam', 'gold', 'ty_youth', 'ntl', 'yingge_library', 'taigiloo', 'dadaocheng', '228_national']:
             self.assertIn(required, all_sources)
         self.assertNotIn('facebook', all_sources)
         self.assertNotIn('threads', all_sources)

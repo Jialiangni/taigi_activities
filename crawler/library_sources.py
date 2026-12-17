@@ -1,6 +1,6 @@
 """District library listings: scoped links and the publishers' real pagination."""
 import re
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 from .collection import Collector, CollectionError, Document, Result, candidate, relevant
 from .posters import poster_fields
 
@@ -79,6 +79,10 @@ class LibraryListingCrawler(Collector):
                 if urlsplit(ev['final_url']).hostname != urlsplit(url).hostname:
                     raise CollectionError('unapproved_redirect_host')
                 links, more, doc = listing_page(html, ev['final_url'], self.spec)
+                if kind == 'new_taipei' and page > 1:
+                    returned = [n.attrs.get('value') for n in doc.root.all('input') if n.attrs.get('name') == 'page']
+                    if returned != [str(page)]:
+                        raise CollectionError('library_page_filter_ignored')
                 scope = tuple(parse_qs(urlsplit(url).query).get('n', [self.spec['id']]))
                 fingerprint = (scope, tuple(u for u, title in links))
                 if links and fingerprint in fingerprints:
@@ -91,10 +95,12 @@ class LibraryListingCrawler(Collector):
                 elif kind == 'new_taipei':
                     next_pages = [n for n, _ in more if n > page]
                     if next_pages:
-                        allowed = {'csrfToken', 'page', 'isPage', 'pageSize', 'orderField', 'orderType', 'svcId'}
-                        form = {n.attrs['name']: n.attrs.get('value', '') for n in doc.root.all('input') if n.attrs.get('name') in allowed}
-                        form.update(area=self.spec['area_code'], branch='', page=str(min(next_pages)), isPage='true')
-                        queue.append((url, min(next_pages), form))
+                        next_page = min(next_pages)
+                        parts = urlsplit(url)
+                        query = parse_qs(parts.query, keep_blank_values=True)
+                        query.update(page=[str(next_page)], isPage=['true'])
+                        next_url = parts._replace(query=urlencode(query, doseq=True)).geturl()
+                        queue.append((next_url, next_page, None))
                 elif more:
                     queue.append((more[0][1], more[0][0], None))
             except CollectionError as e:

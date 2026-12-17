@@ -13,6 +13,7 @@ from .culture import CultureCrawler
 from .institutions import registry
 from .web_sources import WebsiteCrawler
 from .library_sources import LibraryListingCrawler
+from .sources.public_learning import EzlearnCrawler, MhiCrawler
 from .sources.accupass import AccupassCrawler
 from .sources.opentix import OpentixCrawler
 from .sources.eraticket import EraTicketCrawler
@@ -30,6 +31,8 @@ def collectors(config, selected=None):
     pages, details = limits.get('search_pages', 20), limits.get('details', 200)
     definitions = registry()
     sources = {
+        'ntpc_ezlearn': EzlearnCrawler(keywords, pages, details),
+        'moe_mhi': MhiCrawler(keywords, pages, details),
         'accupass': AccupassCrawler(keywords, pages, details),
         'opentix': OpentixCrawler(keywords, pages, details),
         'eraticket': EraTicketCrawler(keywords, pages, details),
